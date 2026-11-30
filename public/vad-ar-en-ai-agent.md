@@ -6,7 +6,7 @@ Guide · AI-agenter
 
 # Vad är en AI-agent? Så fungerar AI-agenter – och så använder ni dem i jobbet
 
-Av [Mikael Söderberg](https://www.4days.ai/om-oss), teknisk grundare 4days.ai · Publicerad 9 oktober 2026 · Uppdaterad 17 november 2026
+Av [Mikael Söderberg](https://www.4days.ai/om-oss), teknisk grundare 4days.ai · Publicerad 9 oktober 2026 · Uppdaterad 30 november 2026
 
 En AI-agent är ett AI-system som får ett mål och själv tar flera steg för att nå det: den planerar, använder verktyg som mejl, kalender eller affärssystem, kontrollerar resultatet och lämnar över till en människa när det behövs. En chatbot svarar på frågor. En agent utför uppgiften, inom de behörigheter ni ger den.
 
@@ -198,6 +198,10 @@ Inte av sig själva. En SI-agent kan göra fel som blir handlingar. OWASP listar
 ### Hur kommer ett svenskt företag igång med AI-agenter?
 
 Välj ett smalt, återkommande flöde. Skriv vad SI-agenten får göra själv, vad som kräver godkännande och vad den aldrig får göra. Ge den bara de verktyg och den data uppgiften behöver, med läsbehörighet först. Kör en testagent på riktiga men ofarliga exempel, med en människa som granskar. Mät timmar och fel innan ni utökar mandatet. Behöver ni hjälp att välja flöde kan ni boka ett samtal via 4days.ai.
+
+### Vad kostar en AI-agent?
+
+Det finns inget enda pris, och vi anger inga belopp. Vanliga modeller är betalning per användning, till exempel per åtgärd, per uppgift, per konversation eller per resultat, och per användare eller licens. Ofta skiljer man på att ta fram SI-agenten och att driva den: kopplingar, tillsyn och ändringar när uppdraget skiftar. Räkna också med er egen tid. Någon ska avgränsa uppdraget, skriva mandatet, granska resultaten och säga stopp. Vilken modell som passar beror på hur ofta uppgiften återkommer och hur mycket en människa fortfarande ska godkänna.
 
 ## Källor
 
