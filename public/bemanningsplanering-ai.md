@@ -6,7 +6,7 @@ Oberoende guide
 
 # Bemanningsplanering och AI-schemaläggning – så fungerar det och så väljer ni verktyg
 
-Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 23 november 2026
+Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 30 november 2026
 
 Bemanningsplanering med AI betyder att ett system räknar fram hur många medarbetare med vilken kompetens som behövs och sedan lägger schemaförslag automatiskt, inom arbetstidslagen, kollektivavtal och medarbetarnas önskemål. Planeraren granskar och beslutar. Det ger mest där behovet varierar och schemat är ett pussel, till exempel i vård, handel och logistik.
 
@@ -89,6 +89,24 @@ Tre mognadsnivåer, från digital anslagstavla till förslag som bygger på en p
 
 En digital anslagstavla blir inte automatisk för att den ligger i molnet. Automatisk blir inte SI-driven för att den följer regler. Prognosen är skillnaden: systemet uppskattar hur stort behovet blir, i stället för att ni skriver in varje timme för hand.
 
+## Digital schemaläggning, schemaläggningssystem och schemaplanering
+
+Digital schemaläggning betyder att schemat finns i ett system, inte på papper eller i en pärm. Det säger inget om vem som räknar. Passen kan fortfarande läggas för hand, rad för rad. Ett schemaläggningssystem är verktyget där det sker: det visar vem som arbetar när, samlar önskemål och ger planerare och medarbetare samma bild.
+
+Schemaläggning av personal är vilka personer som täcker vilka pass, med rätt kompetens och inom avtal. Schemaplanering är steget där passen ritas, innan de publiceras: behov, regler och tillgänglighet ställs mot varandra. Orden används ofta om vartannat. Skillnaden är om ni pratar om systemet, om personerna eller om själva ritandet.
+
+Superintelligens (SI) ändrar inte att någon måste besluta. Den ändrar vem som räknar. I ett rent digitalt schema bygger planeraren varje rad. Med SI kan schemaläggningssystemet räkna fram ett förslag till schemaläggning av personal, utifrån behov, kompetens, vila och önskemål, och räkna om när någon är sjuk. Schemaplaneringen blir då ett granskningsarbete, inte ett räknearbete i ett kalkylark.
+
+Det här är värt att titta på innan ni väljer:
+
+- **Visning eller förslag.** Kan systemet bara visa schemat, eller kan det också räkna fram ett förslag?
+- **Regler som villkor.** Går vila, avtal och kompetens att lägga in så att ett förslag som bryter mot dem kan stoppas?
+- **Insyn.** Kan planeraren se varför förslaget ser ut som det gör, och ändra det?
+- **Medarbetaren.** Kan medarbetaren lämna önskemål och se sina pass utan att någon skickar en fil?
+- **Utträde.** Kan ni exportera passen om ni lämnar verktyget?
+
+En digital anslagstavla är ett steg från papper. Den blir inte automatisk schemaläggning förrän systemet räknar, och inte SI-driven förrän behovet kan uppskattas i stället för att skrivas in timme för timme. Nivåerna står i tabellen ovan.
+
 ## Så lägger ni schema med AI – steg för steg
 
 Grundidén är inte att systemet bestämmer åt er. Det tar det som är regelstyrt. Flödet är detsamma oavsett verktygstyp.
@@ -161,6 +179,22 @@ Gratismallar, gratisnivåer och provperioder finns. De duger för ett litet team
 Vad som brukar gå att göra gratis beror på typen av verktyg. En egen lösning, till exempel en gratismall eller ett kalkylark, kan rita ett enkelt veckoschema men räknar inte avtal. En gratisnivå i ett fristående schemaverktyg kan visa pass och önskemål, men saknar oftast löneunderlag och en koppling till lön och tid. En schemamodul i löne- eller tidsystemet brukar inte ingå gratis, utöver en eventuell provperiod. SI-optimering och prognos kan under en provperiod räkna fram ett förslag utifrån de regler ni har lagt in, och brukar inte finnas som en bestående gratisnivå.
 
 SI kan hjälpa er att fylla en mall. Det är inte samma sak som ett system som känner era vilotider och ert kollektivavtal. Vill ni prova, gör det på en avgränsad period med era egna scheman, och jämför förslaget mot reglerna innan ni publicerar det. I skolan är skillnaden extra tydlig, se avsnittet om skola nedan: en gratismall kan rita ett lektionsrutnät utan att lägga ett personalschema.
+
+## AI-schemaläggning i vården
+
+I vården är schemat ett skiftpussel över dygnet. Någon ska vara på plats natt, helg och vardag, och rätt kompetens ska finnas på rätt pass: legitimation, delegering eller vana vid en viss patientgrupp eller enhet. Behovet är sällan jämnt. En avdelning kan behöva en annan mix på morgonen än på natten.
+
+Reglerna ska in i systemet innan SI räknar. Arbetstidslagen sätter ramar för vila och övertid. Kollektivavtal och lokala överenskommelser kan säga något annat om obekväm tid, beredskap och hur passen får fördelas. Till det kommer sådant som sällan står nedskrivet: vem som inte bör jobba ensam, vilket pass som är tungt efter en natt, och hur en enskild livssituation ska vägas in. Skriv ner de reglerna. Annars räknar systemet utan dem.
+
+SI kan då lägga ett förslag: behov per pass, vilken kompetens som måste finnas, vila, avtal och önskemål. När någon blir sjuk kan förslaget räknas om, i stället för att planeraren ringer sig igenom en lista. SI kan inte avgöra om förslaget är rimligt för just den här gruppen. En människa ska granska, justera och godkänna innan passen publiceras. Utan det godkännandet finns inget schema som kan användas.
+
+I vården är det särskilt värt att kräva det här av verktyget:
+
+- **Kompetens per pass.** Inte bara hur många som är på plats, utan vilken kompetens som måste finnas.
+- **Regler som villkor.** Vila och avtal ska kunna stoppa ett förslag som bryter mot dem.
+- **Mänskligt godkännande.** Planeraren ska se varför ett pass hamnade där det hamnade, kunna ändra det och godkänna innan det publiceras.
+
+Offentligt beskrivna fall i omsorg och på sjukhus står i branschavsnittet nedan. Siffrorna där kommer från verksamheterna själva. Vi generaliserar dem inte.
 
 ## Schemaläggning med SI per bransch
 
@@ -250,6 +284,14 @@ Nej. SI tar räknandet, människan besluten. Systemet kan ta fram förslag utifr
 ### Hur hänger schemaläggning med SI ihop med en 4-dagarsvecka?
 
 I kunskapsbolag är det ofta möten och administration som står i vägen för en kortare vecka. I vård, handel och logistik är det schemat. När SI tar det regelstyrda räknandet frigörs planeringstid, och täckningen kan prövas även om veckan blir kortare. Det är samma grundtanke som i modellen med full lön, 80 procent tid och full output. Effekten ska mätas hos er, inte antas i förväg.
+
+### Vad är digital schemaläggning och ett schemaläggningssystem?
+
+Digital schemaläggning betyder att schemat finns i ett system i stället för på papper. Passen kan fortfarande läggas för hand. Ett schemaläggningssystem är verktyget som visar vem som arbetar när och samlar önskemål. Schemaläggning av personal är vilka personer som täcker vilka pass, med rätt kompetens och inom avtal. Schemaplanering är steget där passen ritas. Superintelligens (SI) tar räknandet: systemet kan räkna fram ett förslag och räkna om det när någon är sjuk. Planeraren granskar och beslutar. Titta på om verktyget bara visar schemat eller också räknar, om regler kan stoppa ett förslag, och om ni kan se varför det ser ut som det gör.
+
+### Hur fungerar AI-schemaläggning i vården?
+
+I vården är schemat ett skiftpussel över dygnet, med kompetenskrav per pass och regler från arbetstidslagen, kollektivavtal och sådant som sällan står nedskrivet. SI kan räkna fram ett förslag när de kraven är inlagda, och räkna om det vid frånvaro. Den avgör inte om förslaget är rimligt för gruppen. En människa ska granska, justera och godkänna innan passen publiceras. Kräv kompetens per pass, regler som kan stoppa ett felaktigt förslag, och insyn i varför ett pass hamnade där det hamnade.
 
 ## Källor
 

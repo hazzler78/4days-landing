@@ -4,6 +4,26 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/webinar",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
+        source: "/webinar/",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
+        source: "/4webbinar",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
+        source: "/4webbinar/",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [{ type: "host", value: "4days.ai" }],
         destination: "https://www.4days.ai/:path*",
