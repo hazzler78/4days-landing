@@ -34,6 +34,26 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/kurser",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
+        source: "/kurser/",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
+        source: "/utbildning",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
+        source: "/utbildning/",
+        destination: "/webbinar",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [{ type: "host", value: "4days.ai" }],
         destination: "https://www.4days.ai/:path*",
