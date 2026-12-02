@@ -1,15 +1,10 @@
 import { NextResponse } from "next/server";
-import { getNextSession, invalidWebinarSessions } from "@/content/webinar";
+import { getNextSession } from "@/content/webinar";
 import { buildWebinarIcs } from "@/lib/server/webinar-ics";
 
 export const dynamic = "force-dynamic";
 
 export function GET() {
-  const invalid = invalidWebinarSessions();
-  if (invalid.length > 0) {
-    console.error("Ogiltiga webbinartider i src/content/webinar.ts", invalid);
-  }
-
   const next = getNextSession();
   if (!next) {
     return new NextResponse("Datum för nästa tillfälle är inte satt.\n", {

@@ -542,6 +542,9 @@ async function main() {
     const { full, md } = buildFiles(pages, date);
     await writeFile(path.join(PUBLIC_DIR, "llms-full.txt"), full, "utf8");
     for (const [slug, body] of Object.entries(md)) {
+      // /webbinar.md is served by src/app/webbinar.md/route.ts so the date
+      // rolls forward with getNextSession(). A static file would freeze it.
+      if (slug === "webbinar") continue;
       const file = path.join(PUBLIC_DIR, `${slug}.md`);
       await mkdir(path.dirname(file), { recursive: true });
       await writeFile(file, body, "utf8");
