@@ -68,7 +68,10 @@ export async function POST(request: Request) {
   if (!last_name) {
     return NextResponse.json({ error: "Efternamn krävs." }, { status: 400 });
   }
-  if (!company) {
+  const source = String(body.source || "").trim();
+  const tags = String(body.tags || "").trim();
+  // Webbinar-anmälan: företag är valfritt. Övriga formulär kräver det fortfarande.
+  if (!company && source !== "webbinar") {
     return NextResponse.json({ error: "Företag krävs." }, { status: 400 });
   }
   if (!consent) {
@@ -87,14 +90,11 @@ export async function POST(request: Request) {
     );
   }
 
-  const source = String(body.source || "").trim();
-  const tags = String(body.tags || "").trim();
-
   const fields: Record<string, string> = {
     name,
     last_name,
-    company,
   };
+  if (company) fields.company = company;
   if (role) fields.role = role;
   if (employees) fields.employees = employees;
   if (phone) fields.phone = phone;

@@ -9,11 +9,17 @@ import { Label } from "@/components/ui/label";
 import { Card, CardContent } from "@/components/ui/card";
 import { hermesGuideMeta } from "@/content/hermes-guide";
 import { plausibleEvents, trackPlausible } from "@/lib/plausible";
+import {
+  hasSignupErrors,
+  validateSignup,
+  type SignupErrors,
+} from "@/lib/signup-validation";
 import { cn } from "@/lib/utils";
 import {
   trackHermesGuideSignup,
   trackWebinarSignup,
 } from "@/lib/vercelEvents";
+import { WebinarSignupSuccess } from "@/components/sections/webinar-signup-success";
 
 type FormState = {
   firstName: string;
@@ -49,6 +55,8 @@ export type HermesGuideFormProps = {
   employees?: string;
   /** Sentence before the privacy-policy link. */
   consentLead?: string;
+  /** Webbinar signup leaves company optional. Other forms still require it. */
+  companyRequired?: boolean;
   signupEvent?: "hermes" | "webinar";
 };
 
@@ -65,6 +73,7 @@ export function HermesGuideForm({
   analyticsPlacement = "hermes-guide-form",
   employees = "10–200",
   consentLead = "Jag vill ha korta tips om Hermes-start och AI-agenter för svenska bolag.",
+  companyRequired = true,
   signupEvent = "hermes",
 }: HermesGuideFormProps) {
   const reactId = useId().replace(/:/g, "");
@@ -73,9 +82,17 @@ export function HermesGuideForm({
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [fieldErrors, setFieldErrors] = useState<SignupErrors>({});
 
   const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    const nextErrors = validateSignup(form, { companyRequired });
+    setFieldErrors(nextErrors);
+    if (hasSignupErrors(nextErrors)) {
+      setError(null);
+      return;
+    }
+
     setSubmitting(true);
     setError(null);
 
@@ -130,6 +147,12 @@ export function HermesGuideForm({
     >
       <CardContent className="p-6 sm:p-8">
         {submitted ? (
+          signupEvent === "webinar" ? (
+            <WebinarSignupSuccess
+              successNote={successNote}
+              onReset={() => setSubmitted(false)}
+            />
+          ) : (
           <div className="py-6 text-center">
             <CheckCircle2 className="mx-auto h-12 w-12 text-accent" />
             <h3 className="mt-4 text-xl font-semibold text-brand">
@@ -157,6 +180,7 @@ export function HermesGuideForm({
               </Button>
             </div>
           </div>
+          )
         ) : (
           <form onSubmit={onSubmit} className="space-y-4" noValidate>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -168,12 +192,21 @@ export function HermesGuideForm({
                   id={`${prefix}-firstName`}
                   required
                   autoComplete="given-name"
+                  aria-invalid={Boolean(fieldErrors.firstName)}
+                  aria-describedby={
+                    fieldErrors.firstName ? `${prefix}-firstName-error` : undefined
+                  }
                   value={form.firstName}
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, firstName: e.target.value }))
                   }
                   placeholder="Förnamn"
                 />
+                {fieldErrors.firstName ? (
+                  <p id={`${prefix}-firstName-error`} role="alert" className="text-sm text-red-700">
+                    {fieldErrors.firstName}
+                  </p>
+                ) : null}
               </div>
               <div className="space-y-2">
                 <Label htmlFor={`${prefix}-lastName`}>
@@ -183,12 +216,21 @@ export function HermesGuideForm({
                   id={`${prefix}-lastName`}
                   required
                   autoComplete="family-name"
+                  aria-invalid={Boolean(fieldErrors.lastName)}
+                  aria-describedby={
+                    fieldErrors.lastName ? `${prefix}-lastName-error` : undefined
+                  }
                   value={form.lastName}
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, lastName: e.target.value }))
                   }
                   placeholder="Efternamn"
                 />
+                {fieldErrors.lastName ? (
+                  <p id={`${prefix}-lastName-error`} role="alert" className="text-sm text-red-700">
+                    {fieldErrors.lastName}
+                  </p>
+                ) : null}
               </div>
             </div>
 
@@ -201,28 +243,51 @@ export function HermesGuideForm({
                 type="email"
                 required
                 autoComplete="email"
+                aria-invalid={Boolean(fieldErrors.email)}
+                aria-describedby={
+                  fieldErrors.email ? `${prefix}-email-error` : undefined
+                }
                 value={form.email}
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, email: e.target.value }))
                 }
                 placeholder="namn@foretag.se"
               />
+              {fieldErrors.email ? (
+                <p id={`${prefix}-email-error`} role="alert" className="text-sm text-red-700">
+                  {fieldErrors.email}
+                </p>
+              ) : null}
             </div>
 
             <div className="space-y-2">
               <Label htmlFor={`${prefix}-company`}>
-                Företag <span className="text-red-500">*</span>
+                Företag{" "}
+                {companyRequired ? (
+                  <span className="text-red-500">*</span>
+                ) : (
+                  <span className="font-normal text-slate-500">(valfritt)</span>
+                )}
               </Label>
               <Input
                 id={`${prefix}-company`}
-                required
+                required={companyRequired}
                 autoComplete="organization"
+                aria-invalid={Boolean(fieldErrors.company)}
+                aria-describedby={
+                  fieldErrors.company ? `${prefix}-company-error` : undefined
+                }
                 value={form.company}
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, company: e.target.value }))
                 }
                 placeholder="Företagsnamn"
               />
+              {fieldErrors.company ? (
+                <p id={`${prefix}-company-error`} role="alert" className="text-sm text-red-700">
+                  {fieldErrors.company}
+                </p>
+              ) : null}
             </div>
 
             <div className="space-y-2">
@@ -247,6 +312,10 @@ export function HermesGuideForm({
                   setForm((prev) => ({ ...prev, consent: e.target.checked }))
                 }
                 required
+                aria-invalid={Boolean(fieldErrors.consent)}
+                aria-describedby={
+                  fieldErrors.consent ? `${prefix}-consent-error` : undefined
+                }
               />
               <span>
                 {consentLead} Läs mer i vår{" "}
@@ -259,6 +328,11 @@ export function HermesGuideForm({
                 .
               </span>
             </label>
+            {fieldErrors.consent ? (
+              <p id={`${prefix}-consent-error`} role="alert" className="text-sm text-red-700">
+                {fieldErrors.consent}
+              </p>
+            ) : null}
 
             {error && (
               <p className="rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-sm text-red-700">

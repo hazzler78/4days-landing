@@ -8,6 +8,7 @@
     "generate:llm": "node scripts/generate-llm-files.mjs",
     "start": "next start",
     "lint": "eslint",
+    "test": "tsx --test tests/*.test.ts",
     "generate:indexnow-key": "node scripts/generate-indexnow-key.js",
     "indexnow": "node scripts/submit-indexnow.js",
     "seed:knowledge": "node scripts/seed-knowledge.js"
@@ -40,6 +41,7 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.14",
     "tailwindcss": "^4",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   },
   "optionalDependencies": {

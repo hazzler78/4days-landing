@@ -10,44 +10,52 @@ import {
   formatSessionWhen,
   getNextSession,
   googleCalendarUrl,
-  invalidWebinarSessions,
   joinPhase,
   webinarCalendarDescription,
   webinarEventTitle,
   webinarIcsPath,
+  webinarPageDescription,
+  webinarPageTitle,
   webinarPath,
+  webinarSteps,
   webinarZoomUrl,
 } from "@/content/webinar";
 
-const title = "Webbinar: Kom igång med SI-agenter";
-const description =
-  "Två gånger i månaden visar vi hur du får agenter att jobba för dig, steg för steg med Grok Bot. Gratis och live via Zoom.";
+const title = webinarPageTitle;
+const description = webinarPageDescription;
+const ogImage = "/og-image-v6.jpg";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: webinarPath },
   openGraph: {
+    type: "website",
+    locale: "sv_SE",
+    siteName: siteConfig.brand,
     title: `${title} | 4days.ai`,
     description,
     url: `${siteConfig.url}${webinarPath}`,
+    images: [
+      {
+        url: ogImage,
+        width: 1200,
+        height: 630,
+        alt: "4days.ai – En dag mer frihet. Med AI.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${title} | 4days.ai`,
+    description,
+    images: [ogImage],
   },
 };
 
 export const revalidate = 60;
 
-const steps = [
-  "Vi ses live i Zoom, två gånger i månaden.",
-  "Vi visar stegen i Grok Bot, så att agenter kan jobba för dig.",
-  "Det är gratis.",
-];
-
 export default function WebinarPage() {
-  const invalid = invalidWebinarSessions();
-  if (invalid.length > 0) {
-    console.error("Ogiltiga webbinartider i src/content/webinar.ts", invalid);
-  }
-
   const next = getNextSession();
   const phase = joinPhase(next);
   const pageUrl = `${siteConfig.url}${webinarPath}`;
@@ -125,8 +133,7 @@ export default function WebinarPage() {
               SI betyder superintelligens.
             </p>
             <p className="mt-3 max-w-2xl text-lg leading-relaxed text-slate-200">
-              Två gånger i månaden visar vi hur du får agenter att jobba för
-              dig, steg för steg med Grok Bot. Gratis och live via Zoom.
+              {description}
             </p>
             <p className="mt-4 text-sm text-slate-300">
               4days.ai · {siteConfig.slogan}
@@ -171,7 +178,7 @@ export default function WebinarPage() {
                 Så går det till
               </h3>
               <ul className="mt-4 space-y-3 text-slate-600">
-                {steps.map((step) => (
+                {webinarSteps.map((step) => (
                   <li key={step} className="flex gap-3">
                     <span
                       className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
@@ -200,12 +207,10 @@ export default function WebinarPage() {
               tags="webbinar"
               idPrefix="webbinar"
               employees=""
+              companyRequired={false}
               submitLabel="Påminn mig"
               consentLead="Jag vill få en påminnelse inför webbinaret från 4days.ai."
               successNote="Bekräfta e-posten (dubbel opt-in). Sen hör vi av oss inför nästa tillfälle."
-              successCtaHref={webinarZoomUrl}
-              successCtaLabel="Gå med i webbinaret"
-              successCtaExternal
               analyticsPlacement="webbinar"
               signupEvent="webinar"
             />
