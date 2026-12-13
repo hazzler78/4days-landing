@@ -84,3 +84,7 @@ Pris och format visas på Amazon.
 Pris och format visas på Amazon.
 
 [Köp boken på Amazon](https://www.amazon.com/dp/B0HPFK8WSN) [Köp pocket på Amazon](https://www.amazon.com/dp/B0HPG5VW8B)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.

@@ -65,13 +65,22 @@ export async function POST(request: Request) {
   if (!name) {
     return NextResponse.json({ error: "Förnamn krävs." }, { status: 400 });
   }
-  if (!last_name) {
-    return NextResponse.json({ error: "Efternamn krävs." }, { status: 400 });
-  }
   const source = String(body.source || "").trim();
   const tags = String(body.tags || "").trim();
-  // Webbinar-anmälan: företag är valfritt. Övriga formulär kräver det fortfarande.
-  if (!company && source !== "webbinar") {
+  const newsletterOptIn =
+    body.newsletter === true || body.newsletter === "yes";
+  // Nyhetsbrev och Publiceringslistan frågar inte efter efternamn.
+  const lastNameOptional =
+    source === "nyhetsbrev" || source === "publiceringslista";
+  if (!last_name && !lastNameOptional) {
+    return NextResponse.json({ error: "Efternamn krävs." }, { status: 400 });
+  }
+  // Företag är valfritt för webbinar, nyhetsbrev och Publiceringslistan.
+  const companyOptional =
+    source === "webbinar" ||
+    source === "nyhetsbrev" ||
+    source === "publiceringslista";
+  if (!company && !companyOptional) {
     return NextResponse.json({ error: "Företag krävs." }, { status: 400 });
   }
   if (!consent) {
@@ -92,13 +101,15 @@ export async function POST(request: Request) {
 
   const fields: Record<string, string> = {
     name,
-    last_name,
   };
+  // MailerLite: first name is `name`. `source` is reserved, so the signup
+  // origin is the custom field `signup_source`. Role is stored as `roll`.
+  if (last_name) fields.last_name = last_name;
   if (company) fields.company = company;
-  if (role) fields.role = role;
+  if (role) fields.roll = role;
   if (employees) fields.employees = employees;
   if (phone) fields.phone = phone;
-  if (source) fields.source = source;
+  if (source) fields.signup_source = source;
   if (tags) fields.tags = tags;
 
   const payload: Record<string, unknown> = {
@@ -108,7 +119,23 @@ export async function POST(request: Request) {
     resubscribe: true,
   };
 
-  const groupIds = subscriberGroupIds(source);
+  const groupIds = subscriberGroupIds(source, { newsletterOptIn });
+  if (
+    source === "webbinar" &&
+    !process.env.MAILERLITE_WEBINAR_GROUP_ID?.trim()
+  ) {
+    console.error(
+      "MAILERLITE_WEBINAR_GROUP_ID saknas. Webbinaranmälan läggs inte i Nyhetsbrev."
+    );
+  }
+  if (
+    source === "publiceringslista" &&
+    !process.env.MAILERLITE_LEADMAGNET_GROUP_ID?.trim()
+  ) {
+    console.error(
+      "MAILERLITE_LEADMAGNET_GROUP_ID saknas. Publiceringslistan läggs bara i Nyhetsbrev."
+    );
+  }
   if (groupIds.length > 0) {
     payload.groups = groupIds;
   }

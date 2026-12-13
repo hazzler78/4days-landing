@@ -41,6 +41,14 @@ export function trackHermesGuideSignup(placement = "hermes-guide-form"): void {
   });
 }
 
+export function trackNewsletterSignup(placement = "nyhetsbrev"): void {
+  vercelTrack("newsletter_signup", {
+    placement,
+    page:
+      typeof window !== "undefined" ? window.location.pathname : undefined,
+  });
+}
+
 export function trackWebinarSignup(placement = "webinar"): void {
   vercelTrack("webinar_signup", {
     placement,

@@ -1,6 +1,6 @@
 # 4days.ai – fullständigt innehåll
 
-> Genererad 2026-11-30 från de 21 sidorna i https://www.4days.ai/sitemap.xml. Texten är kopierad ordagrant från de publika sidorna (navigering, sidfot, cookiebanner och skript är borttagna).
+> Genererad 2026-12-12 från de 23 sidorna i https://www.4days.ai/sitemap.xml. Texten är kopierad ordagrant från de publika sidorna (navigering, sidfot, cookiebanner och skript är borttagna).
 
 ---
 
@@ -131,11 +131,43 @@ Företag med 10–200 anställda som vill bli en mer attraktiv arbetsgivare utan
 
 Nästa steg
 
-## Prenumerera på nyhetsbrevet
+## Nyhetsbrevet En dag mer
 
-Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet.
 
 [Boka 30 min kartläggning](https://calendly.com/hello-4days/30min)
+
+---
+
+## Nyhetsbrevet En dag mer | 4days.ai
+
+URL: https://www.4days.ai/nyhetsbrev
+
+Ett mejl i veckan
+
+# Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
+
+4days.ai · En dag mer frihet. Med AI. Du bekräftar anmälan via mejlet. Avanmäl när du vill.
+
+---
+
+## Publiceringslistan | 4days.ai
+
+URL: https://www.4days.ai/publiceringslistan
+
+Från nyhetsbrevet En dag mer, nr 5
+
+# Publiceringslistan
+
+En sida för svenska kunskapsbolag: vad ni publicerar, vad som får vara skrivet eller skapat med superintelligens (SI), och tre frågor innan det går ut.
+
+Anmäl dig så får du checklistan och nyhetsbrevet En dag mer, ett mejl i veckan. Du bekräftar via mejlet. Avanmäl när du vill.
+
+4days.ai · En dag mer frihet. Med AI.
+
+[Ladda ner Publiceringslistan (PDF)](https://www.4days.ai/downloads/publiceringslistan.pdf)
 
 ---
 
@@ -153,13 +185,13 @@ Två gånger i månaden visar vi hur du får agenter att jobba för dig, steg f�
 
 4days.ai · En dag mer frihet. Med AI.
 
-Nästa tillfälle: Onsdag 2 december 2026, kl. 15:00–15:45
+Nästa tillfälle: Onsdag 16 december 2026, kl. 15:00–15:45
 
 Svensk tid (Europe/Stockholm).
 
 [Påminn mig](https://www.4days.ai/webbinar#paminnelse) [Lägg till i kalendern](https://www.4days.ai/webbinar/nasta.ics) [Gå med i webbinaret (öppnas i ny flik)](https://us06web.zoom.us/j/6621000255?pwd=d8zXlw74UEbp62B1Nz0v7zdx1hxKEY.1)
 
-[Lägg till i Google Kalender (öppnas i ny flik)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Webbinar%3A+Kom+ig%C3%A5ng+med+SI-agenter+%284days.ai%29&dates=20261202T140000Z%2F20261202T144500Z&details=Kom+ig%C3%A5ng+med+SI-agenter+%28superintelligens%29%2C+live+med+4days.ai.%0A%0AG%C3%A5+med+i+webbinaret%3A+https%3A%2F%2Fus06web.zoom.us%2Fj%2F6621000255%3Fpwd%3Dd8zXlw74UEbp62B1Nz0v7zdx1hxKEY.1%0A%0AEn+dag+mer+frihet.+Med+AI.&location=https%3A%2F%2Fus06web.zoom.us%2Fj%2F6621000255%3Fpwd%3Dd8zXlw74UEbp62B1Nz0v7zdx1hxKEY.1&ctz=Europe%2FStockholm)
+[Lägg till i Google Kalender (öppnas i ny flik)](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Webbinar%3A+Kom+ig%C3%A5ng+med+SI-agenter+%284days.ai%29&dates=20261216T140000Z%2F20261216T144500Z&details=Kom+ig%C3%A5ng+med+SI-agenter+%28superintelligens%29%2C+live+med+4days.ai.%0A%0AG%C3%A5+med+i+webbinaret%3A+https%3A%2F%2Fus06web.zoom.us%2Fj%2F6621000255%3Fpwd%3Dd8zXlw74UEbp62B1Nz0v7zdx1hxKEY.1%0A%0AEn+dag+mer+frihet.+Med+AI.&location=https%3A%2F%2Fus06web.zoom.us%2Fj%2F6621000255%3Fpwd%3Dd8zXlw74UEbp62B1Nz0v7zdx1hxKEY.1&ctz=Europe%2FStockholm)
 
 ## Få en påminnelse
 
@@ -219,7 +251,7 @@ Börja med att prenumerera på nyhetsbrevet via formuläret. Därefter kan du bo
 
 Vill du veta hur 4-dagarsvecka kan se ut hos er?
 
-[Boka 30 min kartläggning](https://calendly.com/hello-4days/30min) [Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide)
+[Boka 30 min kartläggning](https://calendly.com/hello-4days/30min) [Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev)
 
 ---
 
@@ -305,7 +337,9 @@ Bok – [Fyra dagar, full lön, samma resultat?](https://www.4days.ai/boken) –
 
 Ny · AI-agenter – [Starta Hermes på några klick](https://www.4days.ai/gratis-guide-hermes-agenter) – Klicka Starta här, installera Hermes Desktop, koppla Grok/xAI och kör din första agent samma dag.
 
-Nyhetsbrev – [Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) – Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl.
+Nyhetsbrev – [Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) – Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
+
+Checklista – [Publiceringslistan](https://www.4days.ai/publiceringslistan) – En sida för svenska kunskapsbolag: vad ni publicerar, och vad som får vara skrivet eller skapat med superintelligens (SI).
 
 ## Vill ni veta var AI gör störst nytta hos just er?
 
@@ -429,9 +463,13 @@ Vill du förstå hur AI-delen går till i praktiken? Läs mer om [AI-automatiser
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -491,9 +529,13 @@ Lönsamheten står och faller med att produktiviteten inte sjunker. Därför mä
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -549,9 +591,13 @@ Man behöver inte gå hela vägen direkt. Många börjar med en kartläggning oc
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -678,9 +724,13 @@ Funderar ni på en fyradagarsvecka men vill veta vilka risker som gäller just e
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -745,9 +795,13 @@ Ett Kickstart-paket ger er en konkret plan plus de första automatiseringarna p�
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -980,6 +1034,10 @@ Boka 30 minuter så tittar vi på ett avgränsat flöde hos er. Eller läs hur v
 
 [Boka 30 min](https://calendly.com/hello-4days/30min) [Läs om automatisering](https://www.4days.ai/ai-automatisering-foretag)
 
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
+
 ---
 
 ## Bevispaketet – fyra sparade timmar i veckan, annars pengarna tillbaka | 4days.ai
@@ -1088,6 +1146,10 @@ Hör av dig via 4days.ai. Boka 30 minuter, eller mejla [hello@4days.ai](mailto:h
 
 [Boka 30 min intro](https://calendly.com/hello-4days/30min) [Mejla hello@4days.ai](mailto:hello@4days.ai?subject=Bevispaketet%20via%204days.ai)
 
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
+
 ---
 
 ## Fyra dagar, full lön, samma resultat? – Joseph Tran | 4days.ai
@@ -1178,6 +1240,10 @@ Pris och format visas på Amazon.
 Pris och format visas på Amazon.
 
 [Köp boken på Amazon](https://www.amazon.com/dp/B0HPFK8WSN) [Köp pocket på Amazon](https://www.amazon.com/dp/B0HPG5VW8B)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -1276,9 +1342,13 @@ Begreppet är myntat och varumärkesskyddat av 4 Day Week Global, som skapade mo
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -1361,9 +1431,13 @@ Att spara tid är värdefullt i sig, men den verkliga vinsten uppstår när tide
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -1427,9 +1501,13 @@ Vi arbetar i fyra steg: kartläggning av processer, AI-automatisering av de mest
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -1497,9 +1575,13 @@ Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mej
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -1820,7 +1902,11 @@ I vården är schemat ett skiftpussel över dygnet, med kompetenskrav per pass o
 
 Berätta hur schemat läggs idag. Vi kartlägger var superintelligens kan ta det regelstyrda räknandet – utan att lova en siffra i förväg.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
 
 ---
 
@@ -1841,15 +1927,16 @@ URL: https://www.4days.ai/integritetspolicy
 
 ## 2. Vilka uppgifter samlar vi in?
 
-Via landningssidans formulär kan vi behandla:
+Via formulär på webbplatsen kan vi behandla:
 
-- Förnamn och efternamn
+- Förnamn, och efternamn när du anger det
 - Företagsnamn
+- Roll (valfritt)
 - E-postadress
 - Telefonnummer (valfritt – endast om du fyller i det)
 - Meddelanden i AI-chatten (sparas i vår databas för uppföljning och förbättring av tjänsten; tekniskt sessions-ID i webbläsaren under besöket)
 - Antal anställda (intervall)
-- Samtycke till att ta emot tips och information
+- Vilket samtycke du har gett: nyhetsbrevet En dag mer, Publiceringslistan, en webbinarpåminnelse eller Hermes-tips
 - Tidpunkt för registrering (teknisk metadata)
 
 Vid bokning av strategi-call via Calendly behandlas uppgifter enligt Calendlys integritetspolicy.
@@ -1858,13 +1945,18 @@ Vid besök på webbplatsen kan vi via analytics (efter samtycke) behandla aggreg
 
 ## 3. Varför behandlar vi uppgifterna?
 
-- **Samtycke:** skicka guide, webinar-inbjudan och tips om 4-dagarsvecka, AI-automatisering och AI-konsultation; vid angivet telefonnummer även kontakt per telefon angående samma ärenden
+- **Samtycke, nyhetsbrevet En dag mer:** skicka nyhetsbrevet En dag mer, ett mejl i veckan om vad superintelligens (SI) betyder för er och en sak att göra i veckan. Du kan avanmäla dig när du vill. Vid angivet telefonnummer kan vi även kontakta dig per telefon om samma ärende.
+- **Samtycke, Publiceringslistan:** skicka checklistan Publiceringslistan och nyhetsbrevet En dag mer, ett mejl i veckan. Du kan avanmäla dig när du vill.
+- **Samtycke, webbinarpåminnelse:** skicka en påminnelse inför webbinaret från 4days.ai. Det är ett separat ändamål. Uppgifterna används bara för påminnelsen och raderas efter webbinaret. Du läggs till i nyhetsbrevet bara om du kryssar i den separata rutan.
+- **Samtycke, Hermes-tips:** skicka korta tips om Hermes-start och AI-agenter när du har bett om det. Nyhetsbrevet En dag mer läggs till bara om du kryssar i den separata rutan.
 - **Berättigat intresse:** besvara frågor via AI-chatten, förbättra och träna vår AI-assistent, utveckla vårt erbjudande och förbättra webbplatsen (analytics efter samtycke)
 - **Avtal / förberedande åtgärder:** boka och genomföra strategi-samtal via Calendly
 
 ## 4. Hur länge sparar vi uppgifterna?
 
 Prenumerationsuppgifter sparas så länge du är prenumerant hos oss eller tills du avregistrerar dig. Därefter raderas eller anonymiseras uppgifterna inom rimlig tid, om inte längre lagring krävs enligt lag (t.ex. bokföringsregler).
+
+Uppgifter som bara samlats in för webbinarpåminnelsen raderas efter webbinaret.
 
 Chattloggar sparas i upp till 12 månader och raderas eller anonymiseras därefter, om inte längre lagring krävs enligt lag.
 

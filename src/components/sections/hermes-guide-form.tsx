@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent } from "@/components/ui/card";
 import { hermesGuideMeta } from "@/content/hermes-guide";
+import { newsletterAlsoConsent } from "@/content/newsletter";
 import { plausibleEvents, trackPlausible } from "@/lib/plausible";
 import {
   hasSignupErrors,
@@ -28,6 +29,7 @@ type FormState = {
   company: string;
   role: string;
   consent: boolean;
+  newsletter: boolean;
 };
 
 const initialState: FormState = {
@@ -37,6 +39,7 @@ const initialState: FormState = {
   company: "",
   role: "",
   consent: false,
+  newsletter: false,
 };
 
 export type HermesGuideFormProps = {
@@ -58,6 +61,11 @@ export type HermesGuideFormProps = {
   /** Webbinar signup leaves company optional. Other forms still require it. */
   companyRequired?: boolean;
   signupEvent?: "hermes" | "webinar";
+  /**
+   * Unticked extra checkbox for En dag mer.
+   * Webbinar and Hermes consent do not cover the newsletter.
+   */
+  showNewsletterOptIn?: boolean;
 };
 
 export function HermesGuideForm({
@@ -75,6 +83,7 @@ export function HermesGuideForm({
   consentLead = "Jag vill ha korta tips om Hermes-start och AI-agenter för svenska bolag.",
   companyRequired = true,
   signupEvent = "hermes",
+  showNewsletterOptIn = true,
 }: HermesGuideFormProps) {
   const reactId = useId().replace(/:/g, "");
   const prefix = idPrefix || `hermes-${reactId}`;
@@ -108,6 +117,7 @@ export function HermesGuideForm({
           role: form.role,
           ...(employees ? { employees } : {}),
           consent: form.consent,
+          newsletter: form.newsletter,
           source,
           tags,
         }),
@@ -332,6 +342,23 @@ export function HermesGuideForm({
               <p id={`${prefix}-consent-error`} role="alert" className="text-sm text-red-700">
                 {fieldErrors.consent}
               </p>
+            ) : null}
+
+            {showNewsletterOptIn ? (
+              <label className="flex items-start gap-3 text-xs leading-relaxed text-slate-600">
+                <input
+                  type="checkbox"
+                  className="mt-0.5 h-4 w-4 rounded border-slate-300 text-accent focus:ring-accent"
+                  checked={form.newsletter}
+                  onChange={(e) =>
+                    setForm((prev) => ({
+                      ...prev,
+                      newsletter: e.target.checked,
+                    }))
+                  }
+                />
+                <span>{newsletterAlsoConsent}</span>
+              </label>
             ) : null}
 
             {error && (

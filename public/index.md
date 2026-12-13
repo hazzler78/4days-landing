@@ -123,8 +123,8 @@ Företag med 10–200 anställda som vill bli en mer attraktiv arbetsgivare utan
 
 Nästa steg
 
-## Prenumerera på nyhetsbrevet
+## Nyhetsbrevet En dag mer
 
-Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl.
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejlet.
 
 [Boka 30 min kartläggning](https://calendly.com/hello-4days/30min)

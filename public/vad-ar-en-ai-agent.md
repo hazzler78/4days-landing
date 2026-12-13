@@ -224,3 +224,7 @@ Det finns inget enda pris, och vi anger inga belopp. Vanliga modeller är betaln
 Boka 30 minuter så tittar vi på ett avgränsat flöde hos er. Eller läs hur vi arbetar med automatisering för företag.
 
 [Boka 30 min](https://calendly.com/hello-4days/30min) [Läs om automatisering](https://www.4days.ai/ai-automatisering-foretag)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.

@@ -13,15 +13,16 @@
 
 ## 2. Vilka uppgifter samlar vi in?
 
-Via landningssidans formulär kan vi behandla:
+Via formulär på webbplatsen kan vi behandla:
 
-- Förnamn och efternamn
+- Förnamn, och efternamn när du anger det
 - Företagsnamn
+- Roll (valfritt)
 - E-postadress
 - Telefonnummer (valfritt – endast om du fyller i det)
 - Meddelanden i AI-chatten (sparas i vår databas för uppföljning och förbättring av tjänsten; tekniskt sessions-ID i webbläsaren under besöket)
 - Antal anställda (intervall)
-- Samtycke till att ta emot tips och information
+- Vilket samtycke du har gett: nyhetsbrevet En dag mer, Publiceringslistan, en webbinarpåminnelse eller Hermes-tips
 - Tidpunkt för registrering (teknisk metadata)
 
 Vid bokning av strategi-call via Calendly behandlas uppgifter enligt Calendlys integritetspolicy.
@@ -30,13 +31,18 @@ Vid besök på webbplatsen kan vi via analytics (efter samtycke) behandla aggreg
 
 ## 3. Varför behandlar vi uppgifterna?
 
-- **Samtycke:** skicka guide, webinar-inbjudan och tips om 4-dagarsvecka, AI-automatisering och AI-konsultation; vid angivet telefonnummer även kontakt per telefon angående samma ärenden
+- **Samtycke, nyhetsbrevet En dag mer:** skicka nyhetsbrevet En dag mer, ett mejl i veckan om vad superintelligens (SI) betyder för er och en sak att göra i veckan. Du kan avanmäla dig när du vill. Vid angivet telefonnummer kan vi även kontakta dig per telefon om samma ärende.
+- **Samtycke, Publiceringslistan:** skicka checklistan Publiceringslistan och nyhetsbrevet En dag mer, ett mejl i veckan. Du kan avanmäla dig när du vill.
+- **Samtycke, webbinarpåminnelse:** skicka en påminnelse inför webbinaret från 4days.ai. Det är ett separat ändamål. Uppgifterna används bara för påminnelsen och raderas efter webbinaret. Du läggs till i nyhetsbrevet bara om du kryssar i den separata rutan.
+- **Samtycke, Hermes-tips:** skicka korta tips om Hermes-start och AI-agenter när du har bett om det. Nyhetsbrevet En dag mer läggs till bara om du kryssar i den separata rutan.
 - **Berättigat intresse:** besvara frågor via AI-chatten, förbättra och träna vår AI-assistent, utveckla vårt erbjudande och förbättra webbplatsen (analytics efter samtycke)
 - **Avtal / förberedande åtgärder:** boka och genomföra strategi-samtal via Calendly
 
 ## 4. Hur länge sparar vi uppgifterna?
 
 Prenumerationsuppgifter sparas så länge du är prenumerant hos oss eller tills du avregistrerar dig. Därefter raderas eller anonymiseras uppgifterna inom rimlig tid, om inte längre lagring krävs enligt lag (t.ex. bokföringsregler).
+
+Uppgifter som bara samlats in för webbinarpåminnelsen raderas efter webbinaret.
 
 Chattloggar sparas i upp till 12 månader och raderas eller anonymiseras därefter, om inte längre lagring krävs enligt lag.
 

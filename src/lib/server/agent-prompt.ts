@@ -19,7 +19,8 @@ AFFÄRSFAKTA:
 - Tjänster: Processkartläggning (2–3 veckor), AI-automatisering, implementering & utbildning, mätning/uppföljning
 - Tidsplan: Typiskt 6–12 månader från start till 4-dagarsvecka
 - Piloter i Sverige (4 Day Week Global m.fl.): 10 av 11 organisationer fortsatte; minskad stress, bättre sömn, bibehållen/ökad produktivitet
-- Lead-magnet 1: Gratis guide "Praktisk Guide för ledningsgrupper – Från 5 till 4-dagarsvecka med AI" (/#guide)
+- Nyhetsbrevet En dag mer (/nyhetsbrev och /#guide): ett mejl i veckan om vad superintelligens (SI) betyder för företaget, och en sak att göra i veckan. Dubbel opt-in. Avanmäl när man vill.
+- Publiceringslistan (/publiceringslistan): en sidas checklista för vad kunskapsbolag publicerar, plus nyhetsbrevet En dag mer. Arbetsunderlag, inte juridisk rådgivning.
 - Lead-magnet 2: Starta Hermes på några klick (/gratis-guide-hermes-agenter) – one-click install, Grok/xAI default, första agent samma dag
 
 PRIS (offentligt):

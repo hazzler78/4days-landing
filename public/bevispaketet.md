@@ -101,3 +101,7 @@ Via 4days.ai: boka en tid eller mejla hello@4days.ai.
 Hör av dig via 4days.ai. Boka 30 minuter, eller mejla [hello@4days.ai](mailto:hello@4days.ai?subject=Bevispaketet%20via%204days.ai).
 
 [Boka 30 min intro](https://calendly.com/hello-4days/30min) [Mejla hello@4days.ai](mailto:hello@4days.ai?subject=Bevispaketet%20via%204days.ai)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.

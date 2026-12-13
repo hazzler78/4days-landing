@@ -22,7 +22,8 @@ Viktiga fakta:
 
 - [Boka 30 min kartläggning](https://calendly.com/hello-4days/30min): Kort samtal om era processer och var SI kan frigöra tid.
 - [Webbinar: Kom igång med SI-agenter](https://www.4days.ai/webbinar): Gratis och live via Zoom två gånger i månaden. Vi visar steg för steg med Grok Bot hur agenter kan jobba för dig. Nästa tillfälle står på sidan.
-- [Nyhetsbrevet En dag mer](https://www.4days.ai/#guide): Tips om 4-dagarsvecka, SI och nästa webbinar. Du bekräftar anmälan via mejl.
+- [Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev): Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar anmälan via mejl.
+- [Publiceringslistan](https://www.4days.ai/publiceringslistan): En sida för svenska kunskapsbolag om vad ni publicerar, och vad som får vara skrivet eller skapat med SI. Arbetsunderlag, inte juridisk rådgivning.
 - [Gratis guide: Hermes Agents](https://www.4days.ai/gratis-guide-hermes-agenter): Kom igång med Hermes Agents för svenska bolag (e-post krävs).
 
 ## Huvudsidor

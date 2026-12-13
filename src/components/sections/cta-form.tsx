@@ -8,6 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Card, CardContent } from "@/components/ui/card";
+import {
+  newsletterConsent,
+  newsletterPromise,
+} from "@/content/newsletter";
 import { getBookingUrl } from "@/lib/site";
 import { plausibleEvents, trackPlausible } from "@/lib/plausible";
 import { trackBookCallClick, trackGuideSignup } from "@/lib/vercelEvents";
@@ -53,8 +57,8 @@ export function CtaFormSection() {
           role: form.role,
           employees: "10–200",
           consent: form.consent,
-          source: "landing-4days-ai",
-          tags: "4-dagarsvecka,guide,webinar,ai",
+          source: "guide",
+          tags: "en-dag-mer,nyhetsbrev",
         }),
       });
 
@@ -65,7 +69,7 @@ export function CtaFormSection() {
 
       trackGuideSignup("cta-form");
       trackPlausible(plausibleEvents.leadSubmit, {
-        source: "landing-4days-ai",
+        source: "guide",
         path: "/",
       });
       setSubmitted(true);
@@ -90,11 +94,10 @@ export function CtaFormSection() {
         <Reveal className="text-center">
           <p className="text-sm font-semibold text-accent">Nästa steg</p>
           <h2 className="font-display mt-3 text-3xl font-semibold tracking-tight text-brand sm:text-4xl">
-            Prenumerera på nyhetsbrevet
+            Nyhetsbrevet En dag mer
           </h2>
           <p className="mt-4 text-slate-600 leading-relaxed">
-            Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din
-            anmälan via mejl.
+            {newsletterPromise} Du bekräftar anmälan via mejlet.
           </p>
           <div className="mt-6">
             <Button asChild size="lg" variant="outline">
@@ -120,7 +123,8 @@ export function CtaFormSection() {
                     Tack – kolla din inkorg!
                   </h3>
                   <p className="mt-2 text-sm text-slate-600">
-                    Bekräfta din anmälan via länken vi skickar (dubbel opt-in).
+                    Kolla din inkorg och bekräfta via mejlet. Först då börjar
+                    En dag mer.
                   </p>
                   <Button
                     className="mt-6"
@@ -237,8 +241,7 @@ export function CtaFormSection() {
                       required
                     />
                     <span>
-                      Jag vill ha tips om 4-dagarsvecka, AI-automatisering och
-                      inbjudan till nästa webinar. Läs mer i vår{" "}
+                      {newsletterConsent} Läs mer i vår{" "}
                       <Link
                         href="/integritetspolicy"
                         className="font-medium text-accent-dim underline-offset-2 hover:underline"
@@ -267,7 +270,7 @@ export function CtaFormSection() {
                         Skickar...
                       </>
                     ) : (
-                      "Prenumerera på nyhetsbrevet"
+                      "Prenumerera på En dag mer"
                     )}
                   </Button>
                 </form>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { siteConfig } from "@/lib/site";
 
 const companyLinks = [
+  { href: "/nyhetsbrev", label: "Nyhetsbrevet En dag mer" },
   { href: "/om-oss", label: "Om oss" },
   { href: "/webbinar", label: "Webbinar" },
   { href: "/faq", label: "FAQ" },
