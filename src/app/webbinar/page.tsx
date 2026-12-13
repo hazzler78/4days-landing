@@ -210,6 +210,7 @@ export default function WebinarPage() {
               companyRequired={false}
               submitLabel="Påminn mig"
               consentLead="Jag vill få en påminnelse inför webbinaret från 4days.ai."
+              showNewsletterOptIn
               successNote="Bekräfta e-posten (dubbel opt-in). Sen hör vi av oss inför nästa tillfälle."
               analyticsPlacement="webbinar"
               signupEvent="webinar"

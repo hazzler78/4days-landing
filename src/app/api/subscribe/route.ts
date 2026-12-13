@@ -95,10 +95,12 @@ export async function POST(request: Request) {
     last_name,
   };
   if (company) fields.company = company;
-  if (role) fields.role = role;
+  // MailerLite custom field is `roll`. `role` is not a subscriber field.
+  if (role) fields.roll = role;
   if (employees) fields.employees = employees;
   if (phone) fields.phone = phone;
-  if (source) fields.source = source;
+  // `source` is reserved in MailerLite. Origin lives on `signup_source`.
+  if (source) fields.signup_source = source;
   if (tags) fields.tags = tags;
 
   const payload: Record<string, unknown> = {
@@ -108,7 +110,13 @@ export async function POST(request: Request) {
     resubscribe: true,
   };
 
-  const groupIds = subscriberGroupIds(source);
+  const newsletter = body.newsletter === true || body.newsletter === "yes";
+  if (source === "webbinar" && !process.env.MAILERLITE_WEBINAR_GROUP_ID) {
+    console.error(
+      "MAILERLITE_WEBINAR_GROUP_ID saknas. Webbinar-anmälan läggs inte i Nyhetsbrev."
+    );
+  }
+  const groupIds = subscriberGroupIds(source, { newsletter });
   if (groupIds.length > 0) {
     payload.groups = groupIds;
   }
