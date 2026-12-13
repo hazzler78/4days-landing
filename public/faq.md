@@ -40,4 +40,4 @@ Börja med att prenumerera på nyhetsbrevet via formuläret. Därefter kan du bo
 
 Vill du veta hur 4-dagarsvecka kan se ut hos er?
 
-[Boka 30 min kartläggning](https://calendly.com/hello-4days/30min) [Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide)
+[Boka 30 min kartläggning](https://calendly.com/hello-4days/30min) [Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev)

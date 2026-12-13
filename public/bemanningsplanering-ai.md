@@ -313,4 +313,8 @@ I vården är schemat ett skiftpussel över dygnet, med kompetenskrav per pass o
 
 Berätta hur schemat läggs idag. Vi kartlägger var superintelligens kan ta det regelstyrda räknandet – utan att lova en siffra i förväg.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+
+## Nyhetsbrevet En dag mer
+
+Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.

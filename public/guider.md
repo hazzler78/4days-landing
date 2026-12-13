@@ -48,7 +48,9 @@ Bok – [Fyra dagar, full lön, samma resultat?](https://www.4days.ai/boken) –
 
 Ny · AI-agenter – [Starta Hermes på några klick](https://www.4days.ai/gratis-guide-hermes-agenter) – Klicka Starta här, installera Hermes Desktop, koppla Grok/xAI och kör din första agent samma dag.
 
-Nyhetsbrev – [Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) – Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl.
+Nyhetsbrev – [Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) – Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan.
+
+Checklista – [Publiceringslistan](https://www.4days.ai/publiceringslistan) – En sida för svenska kunskapsbolag: vad ni publicerar, och vad som får vara skrivet eller skapat med superintelligens (SI).
 
 ## Vill ni veta var AI gör störst nytta hos just er?
 

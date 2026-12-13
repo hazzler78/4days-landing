@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { NewsletterForm } from "@/components/sections/newsletter-form";
 import { Button } from "@/components/ui/button";
 import { PageAiActions } from "@/components/page-ai-actions";
 import {
@@ -13,6 +14,10 @@ import {
   BOOK_KINDLE_URL,
   BOOK_PAPERBACK_URL,
 } from "@/content/boken";
+import {
+  newsletterConsent,
+  newsletterPromise,
+} from "@/content/newsletter";
 import { getBookingUrl, siteConfig } from "@/lib/site";
 import type { Article } from "@/lib/articles";
 
@@ -299,7 +304,7 @@ export function ArticlePage({ article }: { article: Article }) {
                 ) : article.slug === "bemanningsplanering-ai" ? (
                   "Berätta hur schemat läggs idag. Vi kartlägger var superintelligens kan ta det regelstyrda räknandet – utan att lova en siffra i förväg."
                 ) : (
-                  "Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call."
+                  `${newsletterPromise} Du bekräftar anmälan via mejlet. Eller boka ett kort intro-call.`
                 )}
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -344,7 +349,7 @@ export function ArticlePage({ article }: { article: Article }) {
                 ) : (
                   <>
                     <Button asChild size="lg">
-                      <Link href="/#guide">Prenumerera på nyhetsbrevet</Link>
+                      <Link href="/nyhetsbrev">Nyhetsbrevet En dag mer</Link>
                     </Button>
                     <Button asChild size="lg" variant="secondary">
                       <a
@@ -359,6 +364,22 @@ export function ArticlePage({ article }: { article: Article }) {
                 )}
               </div>
             </div>
+          )}
+
+          {!article.isLegal && (
+            <aside className="mt-10" aria-label="Nyhetsbrevet En dag mer">
+              <h2 className="text-xl font-bold text-brand">
+                Nyhetsbrevet En dag mer
+              </h2>
+              <p className="mt-2 mb-5 text-slate-600">{newsletterPromise}</p>
+              <NewsletterForm
+                source="nyhetsbrev"
+                idPrefix={`artikel-${article.slug}`}
+                consentLead={newsletterConsent}
+                submitLabel="Prenumerera på En dag mer"
+                analyticsPlacement={`artikel-${article.slug}`}
+              />
+            </aside>
           )}
         </article>
       </main>
