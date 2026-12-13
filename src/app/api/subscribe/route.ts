@@ -65,13 +65,18 @@ export async function POST(request: Request) {
   if (!name) {
     return NextResponse.json({ error: "Förnamn krävs." }, { status: 400 });
   }
-  if (!last_name) {
-    return NextResponse.json({ error: "Efternamn krävs." }, { status: 400 });
-  }
   const source = String(body.source || "").trim();
   const tags = String(body.tags || "").trim();
-  // Webbinar-anmälan: företag är valfritt. Övriga formulär kräver det fortfarande.
-  if (!company && source !== "webbinar") {
+  const lastNameOptional =
+    source === "nyhetsbrev" || source === "publiceringslista";
+  const companyOptional =
+    source === "webbinar" ||
+    source === "nyhetsbrev" ||
+    source === "publiceringslista";
+  if (!last_name && !lastNameOptional) {
+    return NextResponse.json({ error: "Efternamn krävs." }, { status: 400 });
+  }
+  if (!company && !companyOptional) {
     return NextResponse.json({ error: "Företag krävs." }, { status: 400 });
   }
   if (!consent) {
@@ -90,10 +95,8 @@ export async function POST(request: Request) {
     );
   }
 
-  const fields: Record<string, string> = {
-    name,
-    last_name,
-  };
+  const fields: Record<string, string> = { name };
+  if (last_name) fields.last_name = last_name;
   if (company) fields.company = company;
   // MailerLite custom field is `roll`. `role` is not a subscriber field.
   if (role) fields.roll = role;

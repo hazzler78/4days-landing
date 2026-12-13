@@ -299,7 +299,7 @@ export function ArticlePage({ article }: { article: Article }) {
                 ) : article.slug === "bemanningsplanering-ai" ? (
                   "Berätta hur schemat läggs idag. Vi kartlägger var superintelligens kan ta det regelstyrda räknandet – utan att lova en siffra i förväg."
                 ) : (
-                  "Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call."
+                  "Nyhetsbrevet En dag mer: ett mejl i veckan om vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar via mejl. Eller boka ett kort intro-call."
                 )}
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -344,7 +344,7 @@ export function ArticlePage({ article }: { article: Article }) {
                 ) : (
                   <>
                     <Button asChild size="lg">
-                      <Link href="/#guide">Prenumerera på nyhetsbrevet</Link>
+                      <Link href="/nyhetsbrev">Nyhetsbrevet En dag mer</Link>
                     </Button>
                     <Button asChild size="lg" variant="secondary">
                       <a

@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/site";
 const companyLinks = [
   { href: "/om-oss", label: "Om oss" },
   { href: "/webbinar", label: "Webbinar" },
+  { href: "/nyhetsbrev", label: "Nyhetsbrevet En dag mer" },
   { href: "/faq", label: "FAQ" },
   { href: "/guider", label: "Alla guider" },
   {

@@ -57,7 +57,7 @@ export function FaqSection() {
               </a>
             </Button>
             <Button asChild size="lg" variant="outline">
-              <Link href="/#guide">Prenumerera på nyhetsbrevet</Link>
+              <Link href="/nyhetsbrev">Nyhetsbrevet En dag mer</Link>
             </Button>
           </div>
         </Reveal>

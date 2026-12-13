@@ -152,6 +152,71 @@ describe("/api/subscribe", () => {
     ]);
   });
 
+  it("accepts nyhetsbrev without company or last name and skips the landing group", async () => {
+    process.env.MAILERLITE_API_TOKEN = "test-token";
+    process.env.MAILERLITE_GROUP_ID = "landing-group";
+    process.env.MAILERLITE_LEADMAGNET_GROUP_ID = "206690149915952170";
+    delete process.env.MAILERLITE_NEWSLETTER_GROUP_ID;
+    let sent: { groups?: string[]; fields?: Record<string, string> } = {};
+    globalThis.fetch = (async (_input: RequestInfo | URL, init?: RequestInit) => {
+      sent = JSON.parse(String(init?.body ?? "{}"));
+      return new Response(JSON.stringify({ data: { id: "test" } }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      });
+    }) as typeof fetch;
+
+    const res = await post(
+      JSON.stringify({
+        email: "ada@example.com",
+        first_name: "Ada",
+        consent: true,
+        source: "nyhetsbrev",
+        tags: "nyhetsbrev",
+        role: "VD",
+      })
+    );
+    assert.equal(res.status, 200);
+    assert.equal(sent.fields?.last_name, undefined);
+    assert.equal(sent.fields?.company, undefined);
+    assert.equal(sent.fields?.roll, "VD");
+    assert.equal(sent.fields?.signup_source, "nyhetsbrev");
+    assert.equal(sent.fields?.source, undefined);
+    assert.deepEqual(sent.groups, ["204098412960810629"]);
+  });
+
+  it("puts publiceringslista in the lead magnet group and Nyhetsbrev", async () => {
+    process.env.MAILERLITE_API_TOKEN = "test-token";
+    process.env.MAILERLITE_GROUP_ID = "landing-group";
+    process.env.MAILERLITE_LEADMAGNET_GROUP_ID = "206690149915952170";
+    delete process.env.MAILERLITE_NEWSLETTER_GROUP_ID;
+    let sent: { groups?: string[]; fields?: Record<string, string> } = {};
+    globalThis.fetch = (async (_input: RequestInfo | URL, init?: RequestInit) => {
+      sent = JSON.parse(String(init?.body ?? "{}"));
+      return new Response(JSON.stringify({ data: { id: "test" } }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      });
+    }) as typeof fetch;
+
+    const res = await post(
+      JSON.stringify({
+        email: "ada@example.com",
+        first_name: "Ada",
+        consent: true,
+        source: "publiceringslista",
+        tags: "publiceringslista",
+      })
+    );
+    assert.equal(res.status, 200);
+    assert.equal(sent.fields?.signup_source, "publiceringslista");
+    assert.deepEqual(sent.groups, [
+      "206690149915952170",
+      "204098412960810629",
+    ]);
+    assert.equal(sent.groups?.includes("landing-group"), false);
+  });
+
   it("does not put a webinar signup in Nyhetsbrev when the webinar group env is missing", async () => {
     process.env.MAILERLITE_API_TOKEN = "test-token";
     delete process.env.MAILERLITE_WEBINAR_GROUP_ID;

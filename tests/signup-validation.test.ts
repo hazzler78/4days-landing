@@ -19,6 +19,14 @@ describe("signup validation", () => {
     assert.equal(hasSignupErrors(errors), false);
   });
 
+  it("accepts nyhetsbrev with email, first name and consent only", () => {
+    const errors = validateSignup(
+      { ...filled, lastName: "", company: "" },
+      { companyRequired: false, lastNameRequired: false }
+    );
+    assert.equal(hasSignupErrors(errors), false);
+  });
+
   it("still requires a company on other forms", () => {
     const errors = validateSignup(
       { ...filled, company: "" },
