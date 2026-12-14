@@ -62,12 +62,81 @@ function isBookArticle(slug: string) {
   return slug === "boken";
 }
 
+/** Splits the agent article so a next-step block can sit after the summary. */
+const AGENT_NEXT_STEP_MARKER = "<!--agent-next-step-->";
+
+const articleProseClass =
+  "prose-article space-y-8 text-base leading-relaxed text-slate-600 [&_a]:font-medium [&_a]:text-accent-dim [&_a]:underline-offset-2 hover:[&_a]:underline [&_h2]:mt-10 [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-brand [&_h3]:mt-6 [&_h3]:mb-2 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-brand [&_li]:my-1 [&_ol]:list-decimal [&_ol]:pl-6 [&_strong]:text-brand [&_ul]:list-disc [&_ul]:pl-6";
+
+function BookingCta({
+  variant,
+}: {
+  variant: "default" | "outline" | "secondary";
+}) {
+  return (
+    <Button asChild size="lg" variant={variant} className="w-full sm:w-auto">
+      <a href={getBookingUrl()} target="_blank" rel="noopener noreferrer">
+        Boka 30 min
+      </a>
+    </Button>
+  );
+}
+
+function WebinarCta({
+  variant,
+}: {
+  variant: "default" | "outline" | "secondary";
+}) {
+  return (
+    <Button asChild size="lg" variant={variant} className="w-full sm:w-auto">
+      <Link href="/webbinar">Se webbinaret</Link>
+    </Button>
+  );
+}
+
+function AgentNextStepLinks({
+  tone,
+  lead,
+}: {
+  tone: "light" | "dark";
+  lead: "webinar" | "booking";
+}) {
+  const secondary = tone === "dark" ? "secondary" : "outline";
+  const booking = (
+    <BookingCta variant={lead === "booking" ? "default" : secondary} />
+  );
+  const webinar = (
+    <WebinarCta variant={lead === "webinar" ? "default" : secondary} />
+  );
+
+  return (
+    <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+      {lead === "webinar" ? (
+        <>
+          {webinar}
+          {booking}
+        </>
+      ) : (
+        <>
+          {booking}
+          {webinar}
+        </>
+      )}
+    </div>
+  );
+}
+
 export function ArticlePage({ article }: { article: Article }) {
   const publishedLabel = formatDate(article.published);
   const modifiedLabel = formatDate(article.modified);
   const agentLead = isAgentLeadArticle(article.slug);
   const proofPackage = isProofPackageArticle(article.slug);
   const bookPage = isBookArticle(article.slug);
+  const agentBody = agentLead
+    ? article.body.split(AGENT_NEXT_STEP_MARKER)
+    : null;
+  const agentIntro = agentBody?.length === 2 ? agentBody[0] : null;
+  const agentRest = agentBody?.length === 2 ? agentBody[1] : null;
 
   return (
     <>
@@ -233,10 +302,39 @@ export function ArticlePage({ article }: { article: Article }) {
             )}
           </header>
 
-          <div
-            className="prose-article mt-10 space-y-8 text-base leading-relaxed text-slate-600 [&_a]:font-medium [&_a]:text-accent-dim [&_a]:underline-offset-2 hover:[&_a]:underline [&_h2]:mt-10 [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-brand [&_h3]:mt-6 [&_h3]:mb-2 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-brand [&_li]:my-1 [&_ol]:list-decimal [&_ol]:pl-6 [&_strong]:text-brand [&_ul]:list-disc [&_ul]:pl-6"
-            dangerouslySetInnerHTML={{ __html: article.body }}
-          />
+          {agentIntro && agentRest ? (
+            <>
+              <div
+                className={`${articleProseClass} mt-10`}
+                dangerouslySetInnerHTML={{ __html: agentIntro }}
+              />
+              <aside
+                className="mt-10 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8"
+                aria-label="Nästa steg"
+              >
+                <p className="text-xs font-semibold uppercase tracking-wide text-accent">
+                  Nästa steg
+                </p>
+                <h2 className="mt-2 text-xl font-bold leading-snug text-brand sm:text-2xl">
+                  Vill ni se hur en agent arbetar i praktiken?
+                </h2>
+                <p className="mt-3 leading-relaxed text-slate-600">
+                  Webbinaret visar ett avgränsat exempel. Vill ni titta på ett
+                  flöde hos er, går det att boka 30 minuter.
+                </p>
+                <AgentNextStepLinks tone="light" lead="webinar" />
+              </aside>
+              <div
+                className={articleProseClass}
+                dangerouslySetInnerHTML={{ __html: agentRest }}
+              />
+            </>
+          ) : (
+            <div
+              className={`${articleProseClass} mt-10`}
+              dangerouslySetInnerHTML={{ __html: article.body }}
+            />
+          )}
 
           {article.related.length > 0 && (
             <aside className="mt-14" aria-label="Relaterade guider">
@@ -267,7 +365,7 @@ export function ArticlePage({ article }: { article: Article }) {
               id={
                 bookPage ? "kop" : proofPackage ? "kontakt" : agentLead ? "kom-igang" : undefined
               }
-              className="mt-14 scroll-mt-24 rounded-3xl bg-brand p-8 text-white shadow-[var(--shadow-premium)]"
+              className={`mt-14 scroll-mt-24 rounded-3xl bg-brand text-white shadow-[var(--shadow-premium)] ${agentLead ? "p-5 sm:p-8" : "p-8"}`}
             >
               <h2 className="text-2xl font-bold">
                 {bookPage
@@ -284,7 +382,7 @@ export function ArticlePage({ article }: { article: Article }) {
                 {bookPage ? (
                   "Pris och format visas på Amazon."
                 ) : agentLead ? (
-                  "Boka 30 minuter så tittar vi på ett avgränsat flöde hos er. Eller läs hur vi arbetar med automatisering för företag."
+                  "Boka 30 minuter så tittar vi på ett avgränsat flöde hos er. Eller se webbinaret, där vi går igenom hur en första agent kan se ut."
                 ) : proofPackage ? (
                   <>
                     Hör av dig via 4days.ai. Boka 30 minuter, eller mejla{" "}
@@ -302,62 +400,49 @@ export function ArticlePage({ article }: { article: Article }) {
                   "Nyhetsbrevet En dag mer: ett mejl i veckan om vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar via mejl. Eller boka ett kort intro-call."
                 )}
               </p>
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                {bookPage ? (
-                  <BookBuyLinks tone="dark" />
-                ) : agentLead ? (
-                  <>
-                    <Button asChild size="lg">
-                      <a
-                        href={getBookingUrl()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Boka 30 min
-                      </a>
-                    </Button>
-                    <Button asChild size="lg" variant="secondary">
-                      <Link href="/ai-automatisering-foretag">
-                        Läs om automatisering
-                      </Link>
-                    </Button>
-                  </>
-                ) : proofPackage ? (
-                  <>
-                    <Button asChild size="lg">
-                      <a
-                        href={getBookingUrl()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Boka 30 min intro
-                      </a>
-                    </Button>
-                    <Button asChild size="lg" variant="secondary">
-                      <a
-                        href={`mailto:${siteConfig.email}?subject=Bevispaketet%20via%204days.ai`}
-                      >
-                        Mejla {siteConfig.email}
-                      </a>
-                    </Button>
-                  </>
-                ) : (
-                  <>
-                    <Button asChild size="lg">
-                      <Link href="/nyhetsbrev">Nyhetsbrevet En dag mer</Link>
-                    </Button>
-                    <Button asChild size="lg" variant="secondary">
-                      <a
-                        href={getBookingUrl()}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Boka 30 min intro
-                      </a>
-                    </Button>
-                  </>
-                )}
-              </div>
+              {agentLead ? (
+                <AgentNextStepLinks tone="dark" lead="booking" />
+              ) : (
+                <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                  {bookPage ? (
+                    <BookBuyLinks tone="dark" />
+                  ) : proofPackage ? (
+                    <>
+                      <Button asChild size="lg">
+                        <a
+                          href={getBookingUrl()}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Boka 30 min intro
+                        </a>
+                      </Button>
+                      <Button asChild size="lg" variant="secondary">
+                        <a
+                          href={`mailto:${siteConfig.email}?subject=Bevispaketet%20via%204days.ai`}
+                        >
+                          Mejla {siteConfig.email}
+                        </a>
+                      </Button>
+                    </>
+                  ) : (
+                    <>
+                      <Button asChild size="lg">
+                        <Link href="/nyhetsbrev">Nyhetsbrevet En dag mer</Link>
+                      </Button>
+                      <Button asChild size="lg" variant="secondary">
+                        <a
+                          href={getBookingUrl()}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Boka 30 min intro
+                        </a>
+                      </Button>
+                    </>
+                  )}
+                </div>
+              )}
             </div>
           )}
         </article>
