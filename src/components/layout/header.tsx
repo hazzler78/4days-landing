@@ -105,7 +105,7 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <Button asChild size="sm" className="hidden sm:inline-flex">
-            <Link href="/#guide">Prenumerera på nyhetsbrevet</Link>
+            <Link href="/nyhetsbrev">Nyhetsbrevet En dag mer</Link>
           </Button>
           <button
             type="button"
@@ -150,8 +150,8 @@ export function Header() {
               </Link>
             ))}
             <Button asChild className="mt-2">
-              <Link href="/#guide" onClick={() => setOpen(false)}>
-                Prenumerera på nyhetsbrevet
+              <Link href="/nyhetsbrev" onClick={() => setOpen(false)}>
+                Nyhetsbrevet En dag mer
               </Link>
             </Button>
           </nav>

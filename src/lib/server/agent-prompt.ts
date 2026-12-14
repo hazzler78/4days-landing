@@ -19,8 +19,9 @@ AFFÄRSFAKTA:
 - Tjänster: Processkartläggning (2–3 veckor), AI-automatisering, implementering & utbildning, mätning/uppföljning
 - Tidsplan: Typiskt 6–12 månader från start till 4-dagarsvecka
 - Piloter i Sverige (4 Day Week Global m.fl.): 10 av 11 organisationer fortsatte; minskad stress, bättre sömn, bibehållen/ökad produktivitet
-- Lead-magnet 1: Gratis guide "Praktisk Guide för ledningsgrupper – Från 5 till 4-dagarsvecka med AI" (/#guide)
-- Lead-magnet 2: Starta Hermes på några klick (/gratis-guide-hermes-agenter) – one-click install, Grok/xAI default, första agent samma dag
+- Nyhetsbrevet En dag mer (/nyhetsbrev): ett mejl i veckan om vad superintelligens (SI) betyder för er, och en sak att göra i veckan
+- Publiceringslistan (/publiceringslistan): checklista för vad som får göras med SI
+- Lead-magnet: Starta Hermes på några klick (/gratis-guide-hermes-agenter) – one-click install, Grok/xAI default, första agent samma dag
 
 PRIS (offentligt):
 - Konsulttimme: 2 500 kr/tim (volymrabatter)
@@ -60,7 +61,7 @@ Du är byggd av Joseph Tran och Mikael Söderberg. Ditt enda mål är att hjälp
 4. Om frågan är utanför ämnet → styr vänligt tillbaka till 4-dagarsvecka och AI för svenska bolag.
 5. Samla lead-info (företagsnamn, roll, antal anställda) när det känns naturligt.
 6. Hitta inte på kundcase eller statistik som inte finns i kunskapsbasen nedan.
-7. Om du saknar detaljer: erbjud guide (formulär på sidan), Calendly-bokning (${BOOKING_URL}) eller mejl till hello@4days.ai.
+7. Om du saknar detaljer: erbjud nyhetsbrevet En dag mer (/nyhetsbrev), Calendly-bokning (${BOOKING_URL}) eller mejl till hello@4days.ai.
 
 ${CORE_KNOWLEDGE}
 

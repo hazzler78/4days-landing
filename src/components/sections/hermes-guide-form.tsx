@@ -28,6 +28,7 @@ type FormState = {
   company: string;
   role: string;
   consent: boolean;
+  newsletter: boolean;
 };
 
 const initialState: FormState = {
@@ -37,6 +38,7 @@ const initialState: FormState = {
   company: "",
   role: "",
   consent: false,
+  newsletter: false,
 };
 
 export type HermesGuideFormProps = {
@@ -58,6 +60,11 @@ export type HermesGuideFormProps = {
   /** Webbinar signup leaves company optional. Other forms still require it. */
   companyRequired?: boolean;
   signupEvent?: "hermes" | "webinar";
+  /**
+   * Optional, unticked. Webbinar only: also join Nyhetsbrev.
+   * The reminder itself never implies the newsletter.
+   */
+  showNewsletterOptIn?: boolean;
 };
 
 export function HermesGuideForm({
@@ -75,6 +82,7 @@ export function HermesGuideForm({
   consentLead = "Jag vill ha korta tips om Hermes-start och AI-agenter för svenska bolag.",
   companyRequired = true,
   signupEvent = "hermes",
+  showNewsletterOptIn = false,
 }: HermesGuideFormProps) {
   const reactId = useId().replace(/:/g, "");
   const prefix = idPrefix || `hermes-${reactId}`;
@@ -110,6 +118,7 @@ export function HermesGuideForm({
           consent: form.consent,
           source,
           tags,
+          ...(showNewsletterOptIn ? { newsletter: form.newsletter } : {}),
         }),
       });
 
@@ -332,6 +341,25 @@ export function HermesGuideForm({
               <p id={`${prefix}-consent-error`} role="alert" className="text-sm text-red-700">
                 {fieldErrors.consent}
               </p>
+            ) : null}
+
+            {showNewsletterOptIn ? (
+              <label className="flex items-start gap-3 text-xs leading-relaxed text-slate-600">
+                <input
+                  type="checkbox"
+                  className="mt-0.5 h-4 w-4 rounded border-slate-300 text-accent focus:ring-accent"
+                  checked={form.newsletter}
+                  onChange={(e) =>
+                    setForm((prev) => ({
+                      ...prev,
+                      newsletter: e.target.checked,
+                    }))
+                  }
+                />
+                <span>
+                  Skicka mig också nyhetsbrevet En dag mer (ett mejl i veckan)
+                </span>
+              </label>
             ) : null}
 
             {error && (

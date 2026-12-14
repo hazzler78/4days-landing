@@ -15,11 +15,14 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export function validateSignup(
   values: SignupValues,
-  options: { companyRequired: boolean }
+  options: { companyRequired: boolean; lastNameRequired?: boolean }
 ): SignupErrors {
   const errors: SignupErrors = {};
+  const lastNameRequired = options.lastNameRequired !== false;
   if (!values.firstName.trim()) errors.firstName = "Ange ditt förnamn.";
-  if (!values.lastName.trim()) errors.lastName = "Ange ditt efternamn.";
+  if (lastNameRequired && !values.lastName.trim()) {
+    errors.lastName = "Ange ditt efternamn.";
+  }
 
   const email = values.email.trim();
   if (!email) errors.email = "Ange din e-postadress.";

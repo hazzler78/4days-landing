@@ -90,11 +90,11 @@ export function CtaFormSection() {
         <Reveal className="text-center">
           <p className="text-sm font-semibold text-accent">Nästa steg</p>
           <h2 className="font-display mt-3 text-3xl font-semibold tracking-tight text-brand sm:text-4xl">
-            Prenumerera på nyhetsbrevet
+            Nyhetsbrevet En dag mer
           </h2>
           <p className="mt-4 text-slate-600 leading-relaxed">
-            Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din
-            anmälan via mejl.
+            Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en
+            sak att göra i veckan. Du bekräftar din anmälan via mejl.
           </p>
           <div className="mt-6">
             <Button asChild size="lg" variant="outline">
@@ -120,7 +120,8 @@ export function CtaFormSection() {
                     Tack – kolla din inkorg!
                   </h3>
                   <p className="mt-2 text-sm text-slate-600">
-                    Bekräfta din anmälan via länken vi skickar (dubbel opt-in).
+                    Bekräfta via mejlet vi skickar. Sedan kommer nyhetsbrevet En
+                    dag mer.
                   </p>
                   <Button
                     className="mt-6"
@@ -237,8 +238,8 @@ export function CtaFormSection() {
                       required
                     />
                     <span>
-                      Jag vill ha tips om 4-dagarsvecka, AI-automatisering och
-                      inbjudan till nästa webinar. Läs mer i vår{" "}
+                      Ja, skicka mig nyhetsbrevet En dag mer, ett mejl i veckan.
+                      Avanmäl när du vill. Läs mer i vår{" "}
                       <Link
                         href="/integritetspolicy"
                         className="font-medium text-accent-dim underline-offset-2 hover:underline"
@@ -267,7 +268,7 @@ export function CtaFormSection() {
                         Skickar...
                       </>
                     ) : (
-                      "Prenumerera på nyhetsbrevet"
+                      "Prenumerera på En dag mer"
                     )}
                   </Button>
                 </form>

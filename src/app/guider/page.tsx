@@ -240,10 +240,16 @@ export default function GuiderPage() {
                 description="Klicka Starta här, installera Hermes Desktop, koppla Grok/xAI och kör din första agent samma dag."
               />
               <GuideCard
-                href="/#guide"
+                href="/nyhetsbrev"
                 tag="Nyhetsbrev"
-                title="Prenumerera på nyhetsbrevet"
-                description="Tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl."
+                title="Nyhetsbrevet En dag mer"
+                description="Ett mejl i veckan: vad superintelligens (SI) betyder för er, och en sak att göra i veckan."
+              />
+              <GuideCard
+                href="/publiceringslistan"
+                tag="Checklista"
+                title="Publiceringslistan"
+                description="Bocka av webb, nyhetsbrev, LinkedIn, kundmejl, offerter och chattbot. Markera vad som får göras med superintelligens (SI)."
               />
             </div>
           </section>
