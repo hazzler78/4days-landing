@@ -6,7 +6,7 @@ Oberoende guide
 
 # Bemanningsplanering och AI-schemaläggning – så fungerar det och så väljer ni verktyg
 
-Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 30 november 2026
+Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 7 december 2026
 
 Bemanningsplanering med AI betyder att ett system räknar fram hur många medarbetare med vilken kompetens som behövs och sedan lägger schemaförslag automatiskt, inom arbetstidslagen, kollektivavtal och medarbetarnas önskemål. Planeraren granskar och beslutar. Det ger mest där behovet varierar och schemat är ett pussel, till exempel i vård, handel och logistik.
 
@@ -196,6 +196,16 @@ I vården är det särskilt värt att kräva det här av verktyget:
 
 Offentligt beskrivna fall i omsorg och på sjukhus står i branschavsnittet nedan. Siffrorna där kommer från verksamheterna själva. Vi generaliserar dem inte.
 
+## AI-schemaläggning i butik och handel
+
+I butik och handel följer behovet kundflödet. Det är sällan jämnt över dagen och veckan: en morgon kan vara gles och en eftermiddag tät, och helg och storhelg kan dra fler besökare än en vanlig vardag. Många medarbetare jobbar deltid, med olika timmar och olika dagar de kan ta.
+
+Önskemål om tillgänglighet behöver in i underlaget, tillsammans med reglerna. Arbetstidslagen sätter ramar för vila, och avtal kan säga något om obekväm tid och helg. Superintelligens (SI) kan räkna fram ett förslag utifrån flöde, deltid, önskemål och de reglerna. SI avgör inte om förslaget är rimligt för just den här butiken. En människa ska granska, justera och godkänna innan passen publiceras.
+
+- **Flöde över dagen och veckan.** Behovet ska kunna följa besökare, inte bara en fast mall.
+- **Deltid och önskemål.** Olika timmar och tillgänglighet ska gå att lägga in, inte bara heltider.
+- **Regler och godkännande.** Vila och avtal ska kunna stoppa ett förslag, och en människa ska godkänna det innan det publiceras.
+
 ## Schemaläggning med SI per bransch
 
 ### Vård och omsorg
@@ -292,6 +302,10 @@ Digital schemaläggning betyder att schemat finns i ett system i stället för p
 ### Hur fungerar AI-schemaläggning i vården?
 
 I vården är schemat ett skiftpussel över dygnet, med kompetenskrav per pass och regler från arbetstidslagen, kollektivavtal och sådant som sällan står nedskrivet. SI kan räkna fram ett förslag när de kraven är inlagda, och räkna om det vid frånvaro. Den avgör inte om förslaget är rimligt för gruppen. En människa ska granska, justera och godkänna innan passen publiceras. Kräv kompetens per pass, regler som kan stoppa ett felaktigt förslag, och insyn i varför ett pass hamnade där det hamnade.
+
+### Hur fungerar AI-schemaläggning i butik?
+
+I butik och handel följer behovet kundflödet under dagen och veckan, och vid helg och storhelg. Många jobbar deltid, så önskemål om tillgänglighet behöver in i underlaget tillsammans med regler om vila och obekväm tid. Superintelligens (SI) kan räkna fram ett schemaförslag. En människa ska granska och godkänna innan passen publiceras.
 
 ## Källor
 

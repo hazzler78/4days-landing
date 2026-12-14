@@ -25,6 +25,8 @@ Ja. I svenska piloter 2024–2026 (bland annat via 4 Day Week Sverige) valde **1
 
 Forskning från bland annat Karlstads universitet och internationella studier pekar åt samma håll: tydliga vinster i hälsa, rekrytering och innovation. Över 90 % av företagen som testat väljer att fortsätta.
 
+Innan ni tar ställning är det värt att läsa [nackdelarna med en 4-dagars arbetsvecka](https://www.4days.ai/4-dagars-arbetsvecka-nackdelar), och hur de kan undvikas.
+
 ## Varför nu? AI är den saknade pusselbiten
 
 Tidigare krävde kortare arbetsvecka oftast fler anställda eller hårdare tempo. Med modern AI ser ekvationen annorlunda ut. AI tar över repetitiva uppgifter som e-posthantering, rapportgenerering, mötesbokning, dataanalys och delar av kundsupporten. Många företag ser tidsbesparingar på **15–30 % redan efter några veckor**, och 30–50 % på de mest repetitiva processerna.
