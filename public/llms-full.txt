@@ -763,7 +763,7 @@ Guide · AI-agenter
 
 # Vad är en AI-agent? Så fungerar AI-agenter – och så använder ni dem i jobbet
 
-Av [Mikael Söderberg](https://www.4days.ai/om-oss), teknisk grundare 4days.ai · Publicerad 9 oktober 2026 · Uppdaterad 30 november 2026
+Av [Mikael Söderberg](https://www.4days.ai/om-oss), teknisk grundare 4days.ai · Publicerad 9 oktober 2026 · Uppdaterad 14 december 2026
 
 En AI-agent är ett AI-system som får ett mål och själv tar flera steg för att nå det: den planerar, använder verktyg som mejl, kalender eller affärssystem, kontrollerar resultatet och lämnar över till en människa när det behövs. En chatbot svarar på frågor. En agent utför uppgiften, inom de behörigheter ni ger den.
 
@@ -774,6 +774,14 @@ I korthet
 - En chatt svarar. En assistent hjälper i stunden. En SI-agent utför uppgiften i flera steg.
 - Den passar när nästa steg inte är givet. Fasta regler löses bättre med vanlig automation.
 - Största risken är att ett fel blir en handling. Börja med läsbehörighet och ett godkännande.
+
+Nästa steg
+
+## Vill ni se hur en agent arbetar i praktiken?
+
+Webbinaret visar ett avgränsat exempel. Vill ni titta på ett flöde hos er, går det att boka 30 minuter.
+
+[Se webbinaret](https://www.4days.ai/webbinar) [Boka 30 min](https://calendly.com/hello-4days/30min)
 
 ## Så fungerar en AI-agent – steg för steg
 
@@ -857,7 +865,7 @@ Ett fel i en chatt stannar i rutan. Ett fel hos en SI-agent kan bli ett mejl ell
 
 ### För breda behörigheter
 
-[OWASP LLM06:2025, excessive agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), är när systemet kan mer än uppgiften kräver: för många funktioner, för höga rättigheter eller för mycket som sker utan godkännande. Ett verktyg som ska läsa mejl ska inte också kunna skicka och radera. Börja med läsbehörighet.
+[OWASP LLM06:2025, excessive agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), är när systemet kan mer än uppgiften kräver: för många funktioner, för höga rättigheter eller för mycket som sker utan godkännande. Ett verktyg som ska läsa mejl ska inte också kunna skicka och radera. Börja med läsbehörighet. Hur ni sätter behörigheten i praktiken, och vad som händer när agenten tas ur drift, står i nästa avsnitt.
 
 ### Dataskydd
 
@@ -866,6 +874,21 @@ Ett fel i en chatt stannar i rutan. Ett fel hos en SI-agent kan bli ett mejl ell
 ### Spårbarhet
 
 Någon ska kunna se vilka steg agenten tog. Utan logg går det inte att rätta ett fel eller säga vem som ansvarar. AI Sweden ställer samma fråga om granskning i efterhand.
+
+## Behörigheter för AI-agenter
+
+Riskavsnittet ovan tar upp vad som händer när en SI-agent kan mer än uppgiften kräver. Här är hur ni sätter åtkomsten i praktiken, när agenten utför uppgifter åt anställda.
+
+- **Minsta behörighet.** Ge bara det uppdraget behöver. Ingen extra åtkomst för säkerhets skull.
+- **Läsa eller skriva.** Börja med läsbehörighet. Skrivrätt är ett eget beslut, system för system. Att läsa kalendern är inte samma sak som att boka om.
+- **Vilka system.** Skriv upp vilka system just den här uppgiften behöver, till exempel mejl, kalender, kundregister eller affärssystem. Resten är stängt.
+- **Godkännande innan något skickas, betalas eller raderas.** Samma gräns som i mandatet: de handlingarna väntar tills en namngiven person har sagt ja. Agenten ärver inte den anställdas hela konto.
+- **Logg.** Spara vilka system agenten rörde och vilka handlingar en människa godkände. Det är underlaget när ni ser över åtkomsten.
+- **Vem som äger agenten.** En namngiven person på företaget äger uppdrag, mandat och åtkomst. Ansvaret ska inte ligga på en avdelning i största allmänhet, och inte hos leverantören.
+
+### Livscykel för AI-agenten
+
+När uppdraget ändras går ni igenom behörigheterna igen. När agenten tas ur drift tar ni bort åtkomsten, stänger kopplingarna och behåller loggen så länge ni behöver kunna se vad som gjordes. En agent som ingen använder ska inte ligga kvar med öppna rättigheter.
 
 ## När ska ni inte använda en agent?
 
@@ -920,7 +943,7 @@ Ett sätt att börja. Ingen utlovad färdig agent en viss dag.
 3. **Vecka 3. Granska.** En namngiven person läser varje resultat och justerar instruktion och stopp.
 4. **Vecka 4. Mät.** Timmar före och efter, och felen ni fångade. Utöka mandatet bara om båda håller.
 
-Vill ni börja med ett avgränsat flöde hos er? Läs hur vi arbetar med [automatisering för företag](https://www.4days.ai/ai-automatisering-foretag), eller gå till [bokningen längst ner](https://www.4days.ai/#kom-igang).
+Vill ni se nästa steg? [Webbinaret](https://www.4days.ai/webbinar) visar ett avgränsat exempel. Vill ni titta på ett flöde hos er, gå till [bokningen längst ner](https://www.4days.ai/#kom-igang).
 
 ## Vanliga frågor
 
@@ -952,6 +975,14 @@ En SI-agent kan förbereda underlag, inte lova ett resultat. Ekonomi: samla fakt
 
 Inte av sig själva. En SI-agent kan göra fel som blir handlingar. OWASP listar prompt injection (LLM01:2025), där en text kan få agenten att frångå sina instruktioner, och excessive agency (LLM06:2025), där behörigheten är vidare än uppgiften. Börja med läsbehörighet, kräv godkännande innan något skickas och se till att stegen går att spåra. Ingen juridisk bedömning.
 
+### Vilka behörigheter ska en AI-agent ha?
+
+Bara de som uppgiften kräver, även när SI-agenten utför uppgifter åt anställda. Den ärver inte deras konton. Börja med läsbehörighet i de system ni skrivit upp, till exempel mejl, kalender eller kundregister. Skrivrätt, och allt som skickas, betalas eller raderar, ska kräva godkännande av en namngiven person. När agenten tas ur drift tar ni bort åtkomsten.
+
+### Hur hanteras livscykeln för en AI-agent?
+
+Någon på företaget äger SI-agenten från start till avslut. Vid start skriver ni mandat och behörighet. Medan den används granskar en människa resultaten, och ni ser över åtkomsten när uppdraget ändras. När agenten tas ur drift tar ni bort behörigheterna, stänger kopplingarna och behåller loggen. En agent som ingen längre använder ska inte ha kvar tillgång till era system.
+
 ### Hur kommer ett svenskt företag igång med AI-agenter?
 
 Välj ett smalt, återkommande flöde. Skriv vad SI-agenten får göra själv, vad som kräver godkännande och vad den aldrig får göra. Ge den bara de verktyg och den data uppgiften behöver, med läsbehörighet först. Kör en testagent på riktiga men ofarliga exempel, med en människa som granskar. Mät timmar och fel innan ni utökar mandatet. Behöver ni hjälp att välja flöde kan ni boka ett samtal via 4days.ai.
@@ -978,9 +1009,9 @@ Det finns inget enda pris, och vi anger inga belopp. Vanliga modeller är betaln
 
 ## Vill ni komma igång med en första testagent?
 
-Boka 30 minuter så tittar vi på ett avgränsat flöde hos er. Eller läs hur vi arbetar med automatisering för företag.
+Boka 30 minuter så tittar vi på ett avgränsat flöde hos er. Eller se webbinaret, där vi går igenom hur en första agent kan se ut.
 
-[Boka 30 min](https://calendly.com/hello-4days/30min) [Läs om automatisering](https://www.4days.ai/ai-automatisering-foretag)
+[Boka 30 min](https://calendly.com/hello-4days/30min) [Se webbinaret](https://www.4days.ai/webbinar)
 
 ---
 
