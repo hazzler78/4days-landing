@@ -22,6 +22,7 @@ Viktiga fakta:
 - [Vad är en AI-agent?](https://www.4days.ai/vad-ar-en-ai-agent): Skillnaden mot chatbot – digital kollega som planerar och agerar, med roll, mandat och ofta eget namn.
 - [Bevispaketet](https://www.4days.ai/bevispaketet): Fem veckors mätning av vad AI ger i arbetstimmar, med era egna siffror. Minst fyra sparade timmar per person och vecka – annars pengarna tillbaka. Pris 45 000–85 000 kr exkl. moms.
 - [Fyra dagar, full lön, samma resultat?](https://www.4days.ai/boken): Bok av Joseph Tran, 4 Days AI AB. Vad forskningen vet om AI, arbetstid och produktivitet – och vad den inte vet. 129 sidor, svenska. Kindle och pocket.
+- [agentmejl](https://www.4days.ai/agentmejl): Öppen källkod (MIT) från fourdays.ai. Lokal brygga så att en AI-agent kan läsa och, när utskick är påslaget, skicka mejl via vanlig IMAP/SMTP. Källkod: https://github.com/hazzler78/agentmejl
 
 ## Guider och artiklar
 
@@ -36,6 +37,30 @@ Viktiga fakta:
 - [4-dagarsvecka för IT- och konsultbolag](https://www.4days.ai/4-dagarsvecka-it-konsultbolag): Varför 4-dagarsvecka passar IT- och konsultbolag särskilt bra, och hur AI frigör fakturerbar tid.
 - [AI-guide för ledningsgrupper](https://www.4days.ai/ai-guide-ledningsgrupper): Hur ledningsgrupper bör tänka kring AI-införande, steg för steg, och vanliga misstag att undvika.
 - [Bemanningsplanering och automatisk schemaläggning med AI](https://www.4days.ai/bemanningsplanering-ai): Oberoende guide: så fungerar det, vilka typer av verktyg som finns, vad det kostar och hur ni väljer rätt.
+
+## agentmejl
+
+[agentmejl](https://www.4days.ai/agentmejl) är fourdays.ai:s lätta lokala brygga mellan en AI-agent (ChatGPT, Claude, DeepSeek och andra) och vanlig webbmejl via IMAP och SMTP, till exempel one.com, Loopia och liknande värdar. Programmet körs på användarens egen dator. Källkod, MIT-licens: [github.com/hazzler78/agentmejl](https://github.com/hazzler78/agentmejl).
+
+Vad det löser:
+- Agenten kan läsa, lista och söka mejl, hämta bilagor (även inbäddade bilder) och spara eller skicka mejl med bilagor. Mejllösenordet ligger kvar i en lokal `.env` och skickas inte till AI-tjänsten eller till fourdays.ai.
+- Listning och läsning använder `BODY.PEEK` och markerar inte mejlen som lästa.
+- Flera brevlådor (`MAILBOX_1_*`, `MAILBOX_2_*` och så vidare), mappar, flytt mellan mappar och läst eller oläst.
+- Utkast sparas i Utkast (Drafts). Bilagor: högst 10 MB totalt, filnamn saneras.
+
+Så körs det:
+- Python 3.10 eller nyare. Bara Pythons standardbibliotek, inga externa paket.
+- MCP-server över stdio: `python agentmejl.py mcp`. Verktyg: `list_new`, `read_mail`, `search_mail`, `get_attachment`.
+- HTTP JSON-server: `python agentmejl.py serve`. Lyssnar på `127.0.0.1`. Varje anrop kräver `Authorization: Bearer <key>`. En tunnel, till exempel `ngrok http 8765`, gör servern nåbar för en agent på en annan maskin.
+
+HTTP-ändpunkter (version 1):
+- GET `/mailboxes`, `/folders`, `/check`, `/list`, `/read/<uid>`, `/search`, `/attachments/<uid>`, `/attachment/<uid>/<index>`
+- POST `/send`, `/draft`, `/mark`, `/move`
+
+Säkerhet:
+- Mejllösenord och API-nyckel ligger strikt i en lokal `.env`.
+- Utskick är av som standard. Det kräver `AGENTMEJL_ALLOW_SEND=true` och API-nyckel, och är begränsat till 20 mejl per timme och brevlåda.
+- Svar sätter `In-Reply-To` och `References`, och en kopia sparas i Skickat (Sent).
 
 ## Juridik
 

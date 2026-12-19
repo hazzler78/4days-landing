@@ -119,6 +119,6 @@ Funderar ni på en fyradagarsvecka men vill veta vilka risker som gäller just e
 
 ## Vill du se hur en 4-dagarsvecka kan se ut hos er?
 
-Prenumerera på nyhetsbrevet – tips om 4-dagarsvecka, AI och nästa webinar. Du bekräftar din anmälan via mejl. Eller boka ett kort intro-call.
+Nyhetsbrevet En dag mer: ett mejl i veckan om vad superintelligens (SI) betyder för er, och en sak att göra i veckan. Du bekräftar via mejl. Eller boka ett kort intro-call.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)

@@ -7,6 +7,7 @@ const companyLinks = [
   { href: "/nyhetsbrev", label: "Nyhetsbrevet En dag mer" },
   { href: "/faq", label: "FAQ" },
   { href: "/guider", label: "Alla guider" },
+  { href: "/agentmejl", label: "agentmejl" },
   {
     href: "/gratis-guide-hermes-agenter",
     label: "Starta Hermes gratis",
