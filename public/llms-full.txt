@@ -1564,7 +1564,7 @@ Oberoende guide
 
 # Bemanningsplanering och AI-schemaläggning – så fungerar det och så väljer ni verktyg
 
-Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 7 december 2026
+Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 22 december 2026
 
 Bemanningsplanering med AI betyder att ett system räknar fram hur många medarbetare med vilken kompetens som behövs och sedan lägger schemaförslag automatiskt, inom arbetstidslagen, kollektivavtal och medarbetarnas önskemål. Planeraren granskar och beslutar. Det ger mest där behovet varierar och schemat är ett pussel, till exempel i vård, handel och logistik.
 
@@ -1577,6 +1577,7 @@ I korthet
 - Det finns fyra verktygstyper: i löne- eller tidsystemet, fristående schemaverktyg, SI-optimering och prognos, och egen lösning.
 - Arbetstidslagen och kollektivavtal måste ligga som regler i systemet. Ni ansvarar för att de är rätt inlagda.
 - Störst nytta där behovet varierar, till exempel i vård, omsorg, handel och logistik.
+- Ett bemanningsplaneringssystem eller schemaläggningsprogram är värt att välja efter prognos, regelkontroller, sjukfrånvaro och koppling till tid och lön.
 
 ## Vad är bemanningsplanering med AI?
 
@@ -1665,6 +1666,33 @@ Det här är värt att titta på innan ni väljer:
 
 En digital anslagstavla är ett steg från papper. Den blir inte automatisk schemaläggning förrän systemet räknar, och inte SI-driven förrän behovet kan uppskattas i stället för att skrivas in timme för timme. Nivåerna står i tabellen ovan.
 
+## Bemanningsplaneringssystem och schemaläggningsprogram
+
+Den som söker ett bemanningsplaneringssystem eller ett schemaläggningsprogram vill oftast veta samma sak: räknar verktyget, eller visar det bara passen? Ett traditionellt schemaprogram är i praktiken en digital anslagstavla. Planeraren skriver in behovet, lägger varje rad och kontrollerar vila och avtal själv. Ett modernt system med stöd av superintelligens (SI) tar det räknearbetet, inom de regler ni har lagt in.
+
+Skillnaden syns i fyra vardagliga moment:
+
+- **Behovsprognos.** Ett traditionellt program väntar på att ni skriver in hur många som behövs. Ett SI-stött system kan uppskatta behovet utifrån historik, bokningar, beläggning eller försäljning, och sedan lägga förslaget mot den prognosen.
+- **Regel- och arbetstidskontroller.** I ett traditionellt program upptäcks ett brott mot dygnsvila eller avtal ofta först när någon läser schemat. I ett modernt system kan vila, övertid, kompetens och avtal ligga som villkor, så att ett förslag som bryter mot dem stoppas innan det publiceras.
+- **Sjukfrånvaro.** När någon blir sjuk räcker det inte att stryka ett namn. Ett traditionellt program lämnar luckan till planeraren. Ett SI-stött system kan räkna fram vem som kan ta passet, med rätt kompetens och utan att vilan bryts, och lämna bytet till planeraren att godkänna.
+- **Tid och lön.** Ett fristående schemaprogram som inte lämnar passen vidare tvingar någon att föra över tiden för hand. Ett användbart bemanningsplaneringssystem ska kunna lämna godkända pass och frånvaro vidare till tidrapportering och lön, så att OB och avtal räknas på samma underlag.
+
+4days.ai säljer inget sådant system. Frågan är vilken typ ni behöver. De fyra verktygstyperna står längre ner. Nivåerna från digital anslagstavla till SI-driven schemaläggning står i tabellen ovan.
+
+### Checklista för svenska SME-bolag som väljer system
+
+I ett litet eller medelstort bolag lägger ofta en driftchef, en butikschef eller en enhetschef schemat vid sidan av annat arbete. Listan nedan är till för den personen. Den svarar på om programmet klarar vardagen. Kravmallen längre ner går djupare på lag, dataskydd, kostnad och pilot.
+
+- **Prognos eller inskrivet behov.** Måste ni skriva in varje timme, eller kan systemet uppskatta behovet från er egen historik?
+- **Kontroll före publicering.** Stoppas ett förslag som bryter mot dygnsvila, veckovila, övertid eller ert avtal, innan passen syns för medarbetarna?
+- **Lucka vid sjukdom.** Kan systemet föreslå en ersättare med rätt kompetens, eller blir sjukfrånvaron en lista ni ringer igenom?
+- **Deltid och ojämnt behov.** Klarar programmet olika timmar, olika dagar och ett behov som skiftar över dagen, utan att ni bygger en ny mall varje vecka?
+- **Överlämning till tid och lön.** Vilka uppgifter går vidare, och måste någon rätta samma pass en gång till i lönesystemet?
+- **En planerare, inte ett projektkontor.** Kan den som lägger schemat i dag granska ett förslag och publicera det, utan att först bli systemförvaltare?
+- **Export.** Kan ni ta med er passen och reglerna om ni byter verktyg?
+
+Kräv att ni får se verktyget lägga en riktig schemaperiod hos er, med era regler, innan ni går vidare. Ett program som bara ser bra ut i en demo har inte visat att det kan lägga ert schema.
+
 ## Så lägger ni schema med AI – steg för steg
 
 Grundidén är inte att systemet bestämmer åt er. Det tar det som är regelstyrt. Flödet är detsamma oavsett verktygstyp.
@@ -1674,6 +1702,20 @@ Grundidén är inte att systemet bestämmer åt er. Det tar det som är regelsty
 3. **Förslag från SI.** Systemet räknar fram ett eller flera scheman mot era mål: täckning, kostnad och fördelning av pass.
 4. **Planeraren granskar.** SI känner inte gruppdynamik, enskilda livssituationer eller verksamhetens kultur. Människan justerar och godkänner, och ska kunna se varför förslaget ser ut som det gör.
 5. **Publicering.** Passen syns för medarbetarna. Önskemål och byten kan hanteras i systemet. Vid frånvaro kan ett nytt förslag räknas fram utifrån kompetens och regler.
+
+## Schema med AI – så fungerar det i vardagen
+
+Schema med AI betyder i vardagen att planeraren inte börjar med ett tomt rutnät. Arbetet går från prognos till ett förslag, och från förslaget till ett publicerat schema. Superintelligens (SI) räknar. Planeraren beslutar. Stegen i föregående avsnitt är desamma. Här är hur de ser ut en vanlig dag.
+
+1. **Underlaget.** Systemet läser det ni har kopplat in: historik, bokningar, beläggning eller försäljning. Det ger en bild av hur många med vilken kompetens som behövs, pass för pass.
+2. **Förslaget.** SI lägger ett schemaförslag mot den bilden, mot tillgänglighet, önskemål, vila och avtal. Planeraren ser förslaget, inte en tom mall.
+3. **Granskningen.** Här ligger det mänskliga arbetet. Ett pass kan behöva flyttas för en livssituation, en upplärning eller något systemet inte ser. Planeraren ska kunna se varför ett namn hamnade på ett pass.
+4. **Publiceringen.** När förslaget är godkänt syns passen för medarbetarna. Önskemål och byten kan hanteras i samma system.
+5. **Samma dag, om någon blir sjuk.** Frånvaron registreras. SI kan räkna om förslaget utifrån kompetens och regler. Planeraren godkänner ersättaren. Luckan blir ett beslut, inte ett nytt schema från början.
+
+Skillnaden mot att lägga schemat för hand är var tiden går. När varje pass räknas manuellt går tiden åt till att flytta namn och kontrollera vila. När schemat läggs med stöd av SI går tiden åt till att granska ett färdigt förslag. Hur lång tid det tar hos er beror på regler, data och hur van planeraren är. Vi lovar ingen viss tidsvinst. Poängen är att räknearbetet kan göras om när förutsättningarna ändras, i stället för att schemat byggs om från början.
+
+Utan inlagda regler, och utan en människa som godkänner, finns inget schema som kan användas. Det gäller både den första publiceringen och bytet vid sjukdom.
 
 ## Kan AI lägga schema enligt arbetstidslagen och kollektivavtal?
 
@@ -1865,6 +1907,14 @@ I vården är schemat ett skiftpussel över dygnet, med kompetenskrav per pass o
 
 I butik och handel följer behovet kundflödet under dagen och veckan, och vid helg och storhelg. Många jobbar deltid, så önskemål om tillgänglighet behöver in i underlaget tillsammans med regler om vila och obekväm tid. Superintelligens (SI) kan räkna fram ett schemaförslag. En människa ska granska och godkänna innan passen publiceras.
 
+### Hur väljer man bemanningsplaneringssystem eller schemaläggningsprogram?
+
+Titta först på om programmet bara visar schemat eller också räknar fram ett förslag. Ett modernt system med stöd av superintelligens (SI) ska kunna uppskatta behovet, stoppa ett förslag som bryter mot vila och avtal, föreslå en ersättare vid sjukdom och lämna godkända pass vidare till tid och lön. I ett svenskt SME-bolag är det också värt att kräva att den som lägger schemat i dag kan granska och publicera utan att bli systemförvaltare, och att ni kan exportera passen om ni byter verktyg. Prova på en riktig schemaperiod hos er innan ni går vidare.
+
+### Hur fungerar schema med AI i praktiken?
+
+Schema med AI betyder att systemet först uppskattar behovet och sedan lägger ett schemaförslag inom regler, avtal och önskemål. Planeraren granskar, justerar och publicerar. Om någon blir sjuk kan förslaget räknas om, och planeraren godkänner ersättaren. Superintelligens (SI) tar räknandet. Utan inlagda regler och utan ett mänskligt godkännande finns inget schema som kan användas.
+
 ## Källor
 
 - [SKR Dela: Tjörns kommun om schemaläggning i äldreomsorgen](https://dela.skr.se/losningar/ai-schemalaggning-omsorg/). Siffrorna om tid, övertid och vikarier är kommunens egna, ett fall.
@@ -1885,7 +1935,7 @@ I butik och handel följer behovet kundflödet under dagen och veckan, och vid h
 
 Berätta hur schemat läggs idag. Vi kartlägger var superintelligens kan ta det regelstyrda räknandet – utan att lova en siffra i förväg.
 
-[Prenumerera på nyhetsbrevet](https://www.4days.ai/#guide) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
+[Nyhetsbrevet En dag mer](https://www.4days.ai/nyhetsbrev) [Boka 30 min intro](https://calendly.com/hello-4days/30min)
 
 ---
 
