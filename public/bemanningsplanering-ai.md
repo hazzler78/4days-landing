@@ -6,7 +6,7 @@ Oberoende guide
 
 # Bemanningsplanering och AI-schemaläggning – så fungerar det och så väljer ni verktyg
 
-Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 22 december 2026
+Av [Mikael Söderberg](https://www.4days.ai/om-oss) · Publicerad 8 juli 2026 · Uppdaterad 28 december 2026
 
 Bemanningsplanering med AI betyder att ett system räknar fram hur många medarbetare med vilken kompetens som behövs och sedan lägger schemaförslag automatiskt, inom arbetstidslagen, kollektivavtal och medarbetarnas önskemål. Planeraren granskar och beslutar. Det ger mest där behovet varierar och schemat är ett pussel, till exempel i vård, handel och logistik.
 
@@ -214,6 +214,12 @@ Vi anger inga belopp i kronor. Vi har inte hittat en oberoende källa med prisin
 
 Ett hypotetiskt räkneexempel, inte en utlovad besparing: ta era planeringstimmar per schemaperiod och multiplicera med er egen timkostnad. Ställ det mot den totala kostnaden, och räkna bara med den tid som faktiskt försvinner när planeraren fortfarande ska granska. Effekten beror på volym, regler och nuläge. Därför börjar vi med en kartläggning innan vi säger något om tid.
 
+## Hur hittar man ett verktyg för automatisk schemaläggning med integration mot lönesystem?
+
+Ett verktyg för automatisk schemaläggning med integration mot lönesystem ska föra över godkända arbetspass, frånvaro och sjukdom, OB, övertid och avtalsregler. Då räknas lönen på samma underlag som schemat, och ingen behöver rätta samma pass manuellt i lönesystemet.
+
+Kontrollera tre saker innan ni väljer. Sker överföringen automatiskt via ett öppet gränssnitt eller API, eller via filimport? Hur hanteras avvikelser och sena passbyten före lönekörningen, så att det som faktiskt arbetades är det som går vidare? 4days.ai är leverantörsneutralt och säljer inget eget schemaläggningssystem. Jämför därför verktygstyper och vad som faktiskt förs över, inte ett varumärke.
+
 ## Finns det gratis AI-schemaläggning?
 
 Gratismallar, gratisnivåer och provperioder finns. De duger för ett litet team eller för privat bruk, till exempel ett enkelt veckoschema hemma eller i en förening. För personalscheman saknar de oftast avtalsregler, löneunderlag och en koppling till lön och tid.
@@ -356,6 +362,10 @@ Titta först på om programmet bara visar schemat eller också räknar fram ett 
 ### Hur fungerar schema med AI i praktiken?
 
 Schema med AI betyder att systemet först uppskattar behovet och sedan lägger ett schemaförslag inom regler, avtal och önskemål. Planeraren granskar, justerar och publicerar. Om någon blir sjuk kan förslaget räknas om, och planeraren godkänner ersättaren. Superintelligens (SI) tar räknandet. Utan inlagda regler och utan ett mänskligt godkännande finns inget schema som kan användas.
+
+### Hur hittar man ett verktyg för automatisk schemaläggning med integration mot lönesystem?
+
+Ett verktyg för automatisk schemaläggning med integration mot lönesystem ska föra över godkända arbetspass, frånvaro och sjukdom, OB, övertid och avtalsregler. Då räknas lönen på samma underlag som schemat, och ingen behöver rätta samma pass manuellt i lönesystemet. Kontrollera tre saker innan ni väljer. Sker överföringen automatiskt via ett öppet gränssnitt eller API, eller via filimport? Hur hanteras avvikelser och sena passbyten före lönekörningen, så att det som faktiskt arbetades är det som går vidare? 4days.ai är leverantörsneutralt och säljer inget eget schemaläggningssystem. Jämför därför verktygstyper och vad som faktiskt förs över, inte ett varumärke.
 
 ## Källor
 
