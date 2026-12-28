@@ -1776,7 +1776,7 @@ Ett hypotetiskt räkneexempel, inte en utlovad besparing: ta era planeringstimma
 
 Ett verktyg för automatisk schemaläggning med integration mot lönesystem ska föra över godkända arbetspass, frånvaro och sjukdom, OB, övertid och avtalsregler. Då räknas lönen på samma underlag som schemat, och ingen behöver rätta samma pass manuellt i lönesystemet.
 
-Kontrollera tre saker innan ni väljer. Sker överföringen automatiskt via ett öppet gränssnitt eller API, eller via filimport? Hur hanteras avvikelser och sena passbyten före lönekörningen, så att det som faktiskt arbetades är det som går vidare? 4days.ai är leverantörsneutralt och säljer inget eget schemaläggningssystem. Jämför därför verktygstyper och vad som faktiskt förs över, inte ett varumärke.
+Kontrollera två saker innan ni väljer. Sker överföringen automatiskt via ett öppet gränssnitt eller API, eller via filimport? Hur hanteras avvikelser och sena passbyten före lönekörningen, så att det som faktiskt arbetades är det som går vidare? 4days.ai är leverantörsneutralt och säljer inget eget schemaläggningssystem. Jämför därför verktygstyper och vad som faktiskt förs över, inte ett varumärke.
 
 ## Finns det gratis AI-schemaläggning?
 
@@ -1923,7 +1923,7 @@ Schema med AI betyder att systemet först uppskattar behovet och sedan lägger e
 
 ### Hur hittar man ett verktyg för automatisk schemaläggning med integration mot lönesystem?
 
-Ett verktyg för automatisk schemaläggning med integration mot lönesystem ska föra över godkända arbetspass, frånvaro och sjukdom, OB, övertid och avtalsregler. Då räknas lönen på samma underlag som schemat, och ingen behöver rätta samma pass manuellt i lönesystemet. Kontrollera tre saker innan ni väljer. Sker överföringen automatiskt via ett öppet gränssnitt eller API, eller via filimport? Hur hanteras avvikelser och sena passbyten före lönekörningen, så att det som faktiskt arbetades är det som går vidare? 4days.ai är leverantörsneutralt och säljer inget eget schemaläggningssystem. Jämför därför verktygstyper och vad som faktiskt förs över, inte ett varumärke.
+Ett verktyg för automatisk schemaläggning med integration mot lönesystem ska föra över godkända arbetspass, frånvaro och sjukdom, OB, övertid och avtalsregler. Då räknas lönen på samma underlag som schemat, och ingen behöver rätta samma pass manuellt i lönesystemet. Kontrollera två saker innan ni väljer. Sker överföringen automatiskt via ett öppet gränssnitt eller API, eller via filimport? Hur hanteras avvikelser och sena passbyten före lönekörningen, så att det som faktiskt arbetades är det som går vidare? 4days.ai är leverantörsneutralt och säljer inget eget schemaläggningssystem. Jämför därför verktygstyper och vad som faktiskt förs över, inte ett varumärke.
 
 ## Källor
 
