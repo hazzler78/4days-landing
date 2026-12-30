@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Instrument_Sans } from "next/font/google";
 import { AnalyticsGate } from "@/components/analytics-gate";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import { CookieConsent } from "@/components/cookie-consent";
 import { PlausibleAnalytics } from "@/components/plausible-analytics";
 import { ChatWidget } from "@/components/chat-widget";
@@ -96,6 +97,7 @@ export default function RootLayout({
         <ChatWidget />
         <PlausibleAnalytics />
         <AnalyticsGate />
+        <GoogleAnalytics />
       </body>
     </html>
   );
